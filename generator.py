@@ -27,9 +27,17 @@ import requests
 import yaml
 
 
-VERSION = "v7"
+VERSION = "v8"
 OUTPUT_PATH = Path("output/clash.yaml")
-TEST_URL = "http://www.gstatic.com/generate_204"
+TEST_URL = "https://www.gstatic.com/generate_204"
+# v8: usability-first multi-round testing. A node must succeed in at least
+# MIN_SUCCESSES of len(TEST_URLS) attempts across two independent targets.
+TEST_URLS = (
+    "https://www.gstatic.com/generate_204",
+    "https://www.youtube.com/generate_204",
+    "https://www.gstatic.com/generate_204",
+)
+MIN_SUCCESSES = 2
 SOURCE_TIMEOUT = 25
 LATENCY_TIMEOUT_MS = 5000
 MAX_RETRIES = 3
@@ -119,6 +127,12 @@ class ProxyMetric:
     latency: int
     region: str
     health_score: float
+    success_rate: float = 1.0
+
+
+def rank_key(item: "ProxyMetric") -> tuple[float, int]:
+    """Usability first: success rate, then median latency. No region bonus."""
+    return (-item.success_rate, item.latency)
 
 
 def fetch_text(url: str, retries: int = MAX_RETRIES) -> str:
@@ -518,26 +532,55 @@ def run_delay_tests(controller_url: str, proxies: list[dict[str, Any]]) -> list[
                 metrics.append(metric)
             if completed % 25 == 0 or completed == len(futures):
                 print(f"[INFO] tested {completed}/{len(futures)} kept={len(metrics)}")
-    metrics.sort(key=lambda item: item.health_score, reverse=True)
+    metrics.sort(key=rank_key)
     return metrics
+
+
+def _delay_once(controller_url: str, name: str, test_url: str) -> int | None:
+    url = (
+        f"{controller_url}/proxies/{quote(name, safe='')}/delay"
+        f"?timeout={LATENCY_TIMEOUT_MS}&url={quote(test_url, safe='')}"
+    )
+    try:
+        response = requests.get(url, timeout=(LATENCY_TIMEOUT_MS / 1000) + 3)
+    except Exception:
+        return None
+    if response.status_code != 200:
+        return None
+    try:
+        latency = int(response.json().get("delay", 0))
+    except Exception:
+        return None
+    if latency <= 0 or latency > LATENCY_TIMEOUT_MS:
+        return None
+    return latency
 
 
 def test_single_proxy(controller_url: str, proxy: dict[str, Any]) -> ProxyMetric | None:
     name = str(proxy["name"])
-    url = (
-        f"{controller_url}/proxies/{quote(name, safe='')}/delay"
-        f"?timeout={LATENCY_TIMEOUT_MS}&url={quote(TEST_URL, safe='')}"
-    )
-    response = requests.get(url, timeout=(LATENCY_TIMEOUT_MS / 1000) + 3)
-    if response.status_code != 200:
+    latencies: list[int] = []
+    for test_url in TEST_URLS:
+        latency = _delay_once(controller_url, name, test_url)
+        if latency is not None:
+            latencies.append(latency)
+        elif not latencies:
+            # First attempt failed: still try the second target once, but a
+            # node failing both independent targets is dead, skip round 3.
+            if len(latencies) == 0 and test_url == TEST_URLS[1]:
+                return None
+    if len(latencies) < MIN_SUCCESSES:
         return None
-    data = response.json()
-    latency = int(data.get("delay", 0))
-    if latency <= 0 or latency > LATENCY_TIMEOUT_MS:
-        return None
+    latencies.sort()
+    median = latencies[len(latencies) // 2]
     region = detect_region(name)
-    score = health_score(name, latency, region)
-    return ProxyMetric(proxy=proxy, latency=latency, region=region, health_score=score)
+    success_rate = len(latencies) / len(TEST_URLS)
+    return ProxyMetric(
+        proxy=proxy,
+        latency=median,
+        region=region,
+        health_score=success_rate,
+        success_rate=success_rate,
+    )
 
 
 def detect_region(name: str) -> str:
@@ -593,16 +636,16 @@ def region_bonus(region: str) -> int:
 
 
 def health_score(name: str, latency: int, region: str) -> float:
-    stability_seed = int(hashlib.sha256(name.encode("utf-8")).hexdigest()[:12], 16)
-    stability = random.Random(stability_seed).random()
-    return (1 / latency) * 0.6 + region_bonus(region) * 0.3 + stability * 0.1
+    # v8: kept only for untested/fallback metrics. Region and pseudo-random
+    # stability no longer influence ranking.
+    return max(0.0, 1.0 - latency / 3000.0)
 
 
 def low_latency_pool(metrics: list[ProxyMetric]) -> list[str]:
     if not metrics:
         return ["DIRECT"]
     ordered = sorted(metrics, key=lambda item: (item.latency, -item.health_score))
-    size = min(max(3, len(ordered) // 5), 30, len(ordered))
+    size = min(max(3, len(ordered) // 5), 15, len(ordered))
     return [item.proxy["name"] for item in ordered[:size]]
 
 
@@ -619,7 +662,7 @@ AI_RULES = (
     "DOMAIN-SUFFIX,muse.ai,AI-POOL",
 )
 
-STREAM_GROUP_LIMIT = 30
+STREAM_GROUP_LIMIT = 15
 STREAM_REGIONS = {"US", "JP", "HK", "SG"}
 # Name tags that mark a node as streaming-oriented in the free sources:
 # netflix / disney / hbo / youtube, plus common Chinese tags meaning
@@ -768,8 +811,8 @@ def load_existing_metrics() -> list[ProxyMetric]:
     return metrics
 
 
-AUTO_GROUP_LIMIT = 40
-REGION_GROUP_LIMIT = 35
+AUTO_GROUP_LIMIT = 20
+REGION_GROUP_LIMIT = 20
 
 
 def build_config(metrics: list[ProxyMetric]) -> dict[str, Any]:
@@ -810,49 +853,63 @@ def build_config(metrics: list[ProxyMetric]) -> dict[str, Any]:
                 "type": "url-test",
                 "proxies": all_names,
                 "url": TEST_URL,
-                "interval": 120,
+                "interval": 300,
+                "tolerance": 50,
+                "lazy": True,
             },
             {
                 "name": "HK-POOL",
                 "type": "url-test",
                 "proxies": hk_names,
                 "url": TEST_URL,
-                "interval": 120,
+                "interval": 300,
+                "tolerance": 50,
+                "lazy": True,
             },
             {
                 "name": "JP-POOL",
                 "type": "url-test",
                 "proxies": jp_names,
                 "url": TEST_URL,
-                "interval": 120,
+                "interval": 300,
+                "tolerance": 50,
+                "lazy": True,
             },
             {
                 "name": "US-POOL",
                 "type": "url-test",
                 "proxies": us_names,
                 "url": TEST_URL,
-                "interval": 120,
+                "interval": 300,
+                "tolerance": 50,
+                "lazy": True,
             },
             {
                 "name": "AI-POOL",
                 "type": "url-test",
                 "proxies": ai_names,
                 "url": TEST_URL,
-                "interval": 120,
+                "interval": 300,
+                "tolerance": 50,
+                "lazy": True,
             },
             {
                 "name": "STREAM-POOL",
                 "type": "url-test",
                 "proxies": stream_names,
                 "url": TEST_URL,
-                "interval": 120,
+                "interval": 300,
+                "tolerance": 50,
+                "lazy": True,
             },
             {
                 "name": "FALLBACK",
                 "type": "fallback",
                 "proxies": ["AUTO-FAST", "HK-POOL", "JP-POOL", "US-POOL"],
                 "url": TEST_URL,
-                "interval": 120,
+                "interval": 300,
+                "tolerance": 50,
+                "lazy": True,
             },
             {
                 "name": "PROXY",
@@ -932,16 +989,19 @@ def main() -> None:
         except Exception as exc:
             print(f"[WARN] real latency benchmark unavailable: {exc}")
 
-    if not metrics:
-        metrics = load_existing_metrics()
-        if metrics:
-            print("[WARN] no live nodes passed; reusing previous non-empty output as degraded fallback")
+    previous = load_existing_metrics()
+    if previous and len(metrics) < 10:
+        print(
+            f"[WARN] publish guard: only {len(metrics)} qualified nodes vs "
+            f"{len(previous)} previously published; keeping previous output"
+        )
+        metrics = previous
 
     if not metrics:
         metrics = [build_direct_fallback_metric()]
         print("[WARN] no live or previous nodes; using DIRECT-FALLBACK degraded config")
 
-    metrics.sort(key=lambda item: item.health_score, reverse=True)
+    metrics.sort(key=rank_key)
     config = build_config(metrics)
     validate_config(config)
     write_config(config)
