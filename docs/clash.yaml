@@ -7,34 +7,10 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v8
-generated-at: '2026-12-14T16:12:10.169181+00:00'
+generated-at: '2026-12-14T16:57:55.987749+00:00'
 proxies:
 - name: 🇺🇸US-23.150.152.38-0199 | 59.449MB
   server: 23.150.152.38
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-95.215.201.18-0129 | 95.071MB
-  server: 95.215.201.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-173.244.56.9-0137 | 69.644MB
-  server: 173.244.56.9
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇺🇸US-38.121.43.225-0134 | 99.74MB
-  server: 38.121.43.225
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-38.22.17.219-0175 | 69.498MB
-  server: 38.22.17.219
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -45,14 +21,8 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-216.106.178.169-0145 | 65.468MB
-  server: 216.106.178.169
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-149.40.57.138-0180 | 75.137MB
-  server: 149.40.57.138
+- name: 🇺🇸US-38.22.17.219-0175 | 69.498MB
+  server: 38.22.17.219
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -63,44 +33,20 @@ proxies:
   port: 19999
   server: 149.40.57.134
   type: ss
-- name: 🇺🇸US-172.111.36.123-0132 | 96.982MB
-  server: 172.111.36.123
+- name: 🇺🇸US-45.86.51.18-0125 | 250.81MB
+  server: 45.86.51.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-84.20.27.183-0127 | 165.355MB
-  server: 84.20.27.183
+- name: 🇺🇸US-38.121.43.18-0133 | 73.073MB
+  server: 38.121.43.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-172.111.38.72-0198 | 36.751MB
-  server: 172.111.38.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-193.151.160.18-0136 | 140.047MB
-  server: 193.151.160.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-137.184.89.151-0126 | 71.077MB
-  server: 137.184.89.151
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-198.98.53.130-0272 | 0.133MB
-  server: 198.98.53.130
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
-- name: 🇺🇸US-193.151.163.18-0130 | 297.938MB
-  server: 193.151.163.18
+- name: 🇺🇸US-38.91.100.39-0187 | 57.758MB
+  server: 38.91.100.39
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -111,87 +57,145 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-45.86.51.18-0125 | 250.81MB
-  server: 45.86.51.18
+- name: 🇺🇸US-172.111.38.72-0198 | 36.751MB
+  server: 172.111.38.72
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US-38.128.66.32-0151 | 80.717MB
-  server: 38.128.66.32
+- name: 🇺🇸US-193.151.160.9-0128 | 129.545MB
+  server: 193.151.160.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #6'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.42
+- name: 🇺🇸US-193.151.160.18-0136 | 140.047MB
+  server: 193.151.160.18
+  port: 19999
   type: ss
-- name: 🇺🇸US-173.244.56.6-0196 | 80.858MB
-  server: 173.244.56.6
-  port: 443
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-149.40.57.133-0205 | 56.449MB
+  server: 149.40.57.133
+  port: 19999
   type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-84.20.27.183-0127 | 165.355MB
+  server: 84.20.27.183
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-38.91.107.188-0168 | 69.623MB
+  server: 38.91.107.188
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-169.197.142.68-0213 | 80.717MB
+  server: 169.197.142.68
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 | ITA 4
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-38.121.43.231-0176 | 71.186MB
+  server: 38.121.43.231
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - type: ss
-  name: 🇯🇵JP日本丨yoyapai.com (4)
-  server: 47.91.15.175
-  port: 5555
-  password: '123456'
+  name: 🇮🇹IT意大利丨yoyapai.com (4)
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.110
   type: ss
-- name: 🇯🇵JP-168.138.205.100-0278 | 0.03MB
-  server: 168.138.205.100
-  port: 53758
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-- type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (4)
-  server: 91.193.58.117
-  port: 443
-  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
-  udp: true
-  tls: true
-  servername: jamph131-1228.pages.dev
-  sni: jamph131-1228.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: Telegram-WangCai2🇨🇳
-    headers:
-      Host: jamph131-1228.pages.dev
-- name: 🇯🇵JP-84.247.155.196-0269 | 0.188MB
-  server: 84.247.155.196
-  port: 443
-  type: ss
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-- name: 🇯🇵JP-84.247.155.196-0267 | 3.553MB
-  server: 84.247.155.196
-  port: 80
-  type: ss
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.241.19.29
+  type: ss
+- name: 🇺🇸US-149.40.57.138-0180 | 75.137MB
+  server: 149.40.57.138
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-193.151.163.18-0130 | 297.938MB
+  server: 193.151.163.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-138.197.89.234-0197 | 2.772MB
+  server: 138.197.89.234
+  port: 28960
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+- name: 🇺🇸US-216.106.178.169-0145 | 65.468MB
+  server: 216.106.178.169
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
   password: '123456'
   port: 5555
-  server: 8.216.17.52
+  server: 8.216.17.189
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵[www.v2nodes.com] ss-JP-1625...
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
+  password: '123456'
+  port: 5555
+  server: 8.209.249.190
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  port: 10612
+  server: 47.242.116.137
   type: ss
 - type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (3)
-  server: 91.193.58.141
+  name: 🇭🇰HK香港節點丨yoyapai.com (2)
+  server: 91.193.58.195
   port: 443
   uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
   udp: true
@@ -219,11 +223,26 @@ proxies:
     path: Telegram-WangCai2🇨🇳
     headers:
       Host: jamph131-1228.pages.dev
+- type: vless
+  name: 🇭🇰HK香港節點丨yoyapai.com (3)
+  server: 91.193.58.141
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
   password: '123456'
   port: 5555
-  server: 8.216.9.154
+  server: 8.216.15.30
   type: ss
 - name: 🇭🇰 香港 | HKG 4
   server: 43.159.4.43
@@ -240,15 +259,27 @@ proxies:
     headers:
       Host: senflarelink-node-d0tqfk.pages.dev
   udp: true
+- name: 🇯🇵JP-84.247.155.196-0267 | 3.553MB
+  server: 84.247.155.196
+  port: 80
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+- name: 🇯🇵JP-84.247.155.196-0269 | 0.188MB
+  server: 84.247.155.196
+  port: 443
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
   password: '123456'
   port: 5555
-  server: 8.216.15.30
+  server: 8.216.18.170
   type: ss
 - type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (2)
-  server: 91.193.58.195
+  name: 🇭🇰HK香港節點丨yoyapai.com (4)
+  server: 91.193.58.117
   port: 443
   uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
   udp: true
@@ -262,10 +293,10 @@ proxies:
     headers:
       Host: jamph131-1228.pages.dev
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
   password: '123456'
   port: 5555
-  server: 8.216.17.189
+  server: 8.216.6.19
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
@@ -280,41 +311,53 @@ proxies:
   server: 8.216.18.167
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
   password: '123456'
   port: 5555
-  server: 8.209.249.190
+  server: 8.216.17.52
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
   password: '123456'
   port: 5555
-  server: 8.216.6.19
+  server: 8.216.6.223
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  password: '123456'
+  port: 5555
+  server: 8.209.221.90
   type: ss
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
   - 🇺🇸US-23.150.152.38-0199 | 59.449MB
-  - 🇺🇸US-95.215.201.18-0129 | 95.071MB
-  - 🇺🇸US-173.244.56.9-0137 | 69.644MB
-  - 🇺🇸US-38.121.43.225-0134 | 99.74MB
-  - 🇺🇸US-38.22.17.219-0175 | 69.498MB
   - 🇺🇸US-185.230.230.18-0131 | 157.054MB
-  - 🇺🇸US-216.106.178.169-0145 | 65.468MB
-  - 🇺🇸US-149.40.57.138-0180 | 75.137MB
+  - 🇺🇸US-38.22.17.219-0175 | 69.498MB
   - 🇺🇸[www.v2nodes.com] ss-US-1616...
-  - 🇺🇸US-172.111.36.123-0132 | 96.982MB
-  - 🇺🇸US-84.20.27.183-0127 | 165.355MB
-  - 🇺🇸US-172.111.38.72-0198 | 36.751MB
-  - 🇺🇸US-193.151.160.18-0136 | 140.047MB
-  - 🇺🇸US-137.184.89.151-0126 | 71.077MB
-  - 🇺🇸US-198.98.53.130-0272 | 0.133MB
-  - 🇺🇸US-193.151.163.18-0130 | 297.938MB
-  - 🇺🇸US-38.22.17.129-0144 | 74.918MB
   - 🇺🇸US-45.86.51.18-0125 | 250.81MB
-  - 🇺🇸US-38.128.66.32-0151 | 80.717MB
-  - '🏳[www.v2nodes.com] ss- #6'
+  - 🇺🇸US-38.121.43.18-0133 | 73.073MB
+  - 🇺🇸US-38.91.100.39-0187 | 57.758MB
+  - 🇺🇸US-38.22.17.129-0144 | 74.918MB
+  - 🇺🇸US-172.111.38.72-0198 | 36.751MB
+  - 🇺🇸US-193.151.160.9-0128 | 129.545MB
+  - 🇺🇸US-193.151.160.18-0136 | 140.047MB
+  - 🇺🇸US-149.40.57.133-0205 | 56.449MB
+  - 🇺🇸US-84.20.27.183-0127 | 165.355MB
+  - 🇺🇸US-38.91.107.188-0168 | 69.623MB
+  - 🇺🇸US-169.197.142.68-0213 | 80.717MB
+  - 🇮🇹 意大利 | ITA 4
+  - 🇺🇸US-38.121.43.231-0176 | 71.186MB
+  - 🇮🇹IT意大利丨yoyapai.com (4)
+  - 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  - '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -322,11 +365,13 @@ proxy-groups:
 - name: HK-POOL
   type: url-test
   proxies:
-  - 🇭🇰HK香港節點丨yoyapai.com (4)
-  - 🇭🇰HK香港節點丨yoyapai.com (3)
-  - 🇭🇰HK香港節點丨yoyapai.com
-  - 🇭🇰 香港 | HKG 4
+  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
   - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰 香港 | HKG 4
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -334,19 +379,21 @@ proxy-groups:
 - name: JP-POOL
   type: url-test
   proxies:
-  - 🇯🇵JP日本丨yoyapai.com (4)
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
-  - 🇯🇵JP-168.138.205.100-0278 | 0.03MB
-  - 🇯🇵JP-84.247.155.196-0269 | 0.188MB
-  - 🇯🇵JP-84.247.155.196-0267 | 3.553MB
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625...
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+  - 🇯🇵JP-84.247.155.196-0267 | 3.553MB
+  - 🇯🇵JP-84.247.155.196-0269 | 0.188MB
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -355,25 +402,25 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇺🇸US-23.150.152.38-0199 | 59.449MB
-  - 🇺🇸US-95.215.201.18-0129 | 95.071MB
-  - 🇺🇸US-173.244.56.9-0137 | 69.644MB
-  - 🇺🇸US-38.121.43.225-0134 | 99.74MB
-  - 🇺🇸US-38.22.17.219-0175 | 69.498MB
   - 🇺🇸US-185.230.230.18-0131 | 157.054MB
-  - 🇺🇸US-216.106.178.169-0145 | 65.468MB
-  - 🇺🇸US-149.40.57.138-0180 | 75.137MB
+  - 🇺🇸US-38.22.17.219-0175 | 69.498MB
   - 🇺🇸[www.v2nodes.com] ss-US-1616...
-  - 🇺🇸US-172.111.36.123-0132 | 96.982MB
-  - 🇺🇸US-84.20.27.183-0127 | 165.355MB
-  - 🇺🇸US-172.111.38.72-0198 | 36.751MB
-  - 🇺🇸US-193.151.160.18-0136 | 140.047MB
-  - 🇺🇸US-137.184.89.151-0126 | 71.077MB
-  - 🇺🇸US-198.98.53.130-0272 | 0.133MB
-  - 🇺🇸US-193.151.163.18-0130 | 297.938MB
-  - 🇺🇸US-38.22.17.129-0144 | 74.918MB
   - 🇺🇸US-45.86.51.18-0125 | 250.81MB
-  - 🇺🇸US-38.128.66.32-0151 | 80.717MB
-  - 🇺🇸US-173.244.56.6-0196 | 80.858MB
+  - 🇺🇸US-38.121.43.18-0133 | 73.073MB
+  - 🇺🇸US-38.91.100.39-0187 | 57.758MB
+  - 🇺🇸US-38.22.17.129-0144 | 74.918MB
+  - 🇺🇸US-172.111.38.72-0198 | 36.751MB
+  - 🇺🇸US-193.151.160.9-0128 | 129.545MB
+  - 🇺🇸US-193.151.160.18-0136 | 140.047MB
+  - 🇺🇸US-149.40.57.133-0205 | 56.449MB
+  - 🇺🇸US-84.20.27.183-0127 | 165.355MB
+  - 🇺🇸US-38.91.107.188-0168 | 69.623MB
+  - 🇺🇸US-169.197.142.68-0213 | 80.717MB
+  - 🇺🇸US-38.121.43.231-0176 | 71.186MB
+  - 🇺🇸US-149.40.57.138-0180 | 75.137MB
+  - 🇺🇸US-193.151.163.18-0130 | 297.938MB
+  - 🇺🇸US-138.197.89.234-0197 | 2.772MB
+  - 🇺🇸US-216.106.178.169-0145 | 65.468MB
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -382,20 +429,20 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇺🇸US-23.150.152.38-0199 | 59.449MB
-  - 🇺🇸US-95.215.201.18-0129 | 95.071MB
-  - 🇺🇸US-173.244.56.9-0137 | 69.644MB
-  - 🇺🇸US-38.121.43.225-0134 | 99.74MB
-  - 🇺🇸US-38.22.17.219-0175 | 69.498MB
   - 🇺🇸US-185.230.230.18-0131 | 157.054MB
-  - 🇺🇸US-216.106.178.169-0145 | 65.468MB
-  - 🇺🇸US-149.40.57.138-0180 | 75.137MB
+  - 🇺🇸US-38.22.17.219-0175 | 69.498MB
   - 🇺🇸[www.v2nodes.com] ss-US-1616...
-  - 🇺🇸US-172.111.36.123-0132 | 96.982MB
-  - 🇺🇸US-84.20.27.183-0127 | 165.355MB
+  - 🇺🇸US-45.86.51.18-0125 | 250.81MB
+  - 🇺🇸US-38.121.43.18-0133 | 73.073MB
+  - 🇺🇸US-38.91.100.39-0187 | 57.758MB
+  - 🇺🇸US-38.22.17.129-0144 | 74.918MB
   - 🇺🇸US-172.111.38.72-0198 | 36.751MB
+  - 🇺🇸US-193.151.160.9-0128 | 129.545MB
   - 🇺🇸US-193.151.160.18-0136 | 140.047MB
-  - 🇺🇸US-137.184.89.151-0126 | 71.077MB
-  - 🇺🇸US-198.98.53.130-0272 | 0.133MB
+  - 🇺🇸US-149.40.57.133-0205 | 56.449MB
+  - 🇺🇸US-84.20.27.183-0127 | 165.355MB
+  - 🇺🇸US-38.91.107.188-0168 | 69.623MB
+  - 🇺🇸US-169.197.142.68-0213 | 80.717MB
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -404,20 +451,20 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇺🇸US-23.150.152.38-0199 | 59.449MB
-  - 🇺🇸US-95.215.201.18-0129 | 95.071MB
-  - 🇺🇸US-173.244.56.9-0137 | 69.644MB
-  - 🇺🇸US-38.121.43.225-0134 | 99.74MB
-  - 🇺🇸US-38.22.17.219-0175 | 69.498MB
   - 🇺🇸US-185.230.230.18-0131 | 157.054MB
-  - 🇺🇸US-216.106.178.169-0145 | 65.468MB
-  - 🇺🇸US-149.40.57.138-0180 | 75.137MB
+  - 🇺🇸US-38.22.17.219-0175 | 69.498MB
   - 🇺🇸[www.v2nodes.com] ss-US-1616...
-  - 🇺🇸US-172.111.36.123-0132 | 96.982MB
-  - 🇺🇸US-84.20.27.183-0127 | 165.355MB
+  - 🇺🇸US-45.86.51.18-0125 | 250.81MB
+  - 🇺🇸US-38.121.43.18-0133 | 73.073MB
+  - 🇺🇸US-38.91.100.39-0187 | 57.758MB
+  - 🇺🇸US-38.22.17.129-0144 | 74.918MB
   - 🇺🇸US-172.111.38.72-0198 | 36.751MB
+  - 🇺🇸US-193.151.160.9-0128 | 129.545MB
   - 🇺🇸US-193.151.160.18-0136 | 140.047MB
-  - 🇺🇸US-137.184.89.151-0126 | 71.077MB
-  - 🇺🇸US-198.98.53.130-0272 | 0.133MB
+  - 🇺🇸US-149.40.57.133-0205 | 56.449MB
+  - 🇺🇸US-84.20.27.183-0127 | 165.355MB
+  - 🇺🇸US-38.91.107.188-0168 | 69.623MB
+  - 🇺🇸US-169.197.142.68-0213 | 80.717MB
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
