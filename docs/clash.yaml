@@ -7,50 +7,52 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v8
-generated-at: '2026-12-16T04:14:27.903999+00:00'
+generated-at: '2026-12-16T05:16:17.667690+00:00'
 proxies:
-- name: 🇩🇪DE_2|1.5MB/s
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US-173.244.56.6-0172 | 49.004MB
-  server: 173.244.56.6
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
 - name: 🇺🇸US-173.244.56.9-0189 | 40.507MB
   server: 173.244.56.9
   port: 443
   type: ss
   cipher: aes-128-gcm
   password: shadowsocks
+- name: 🇩🇪 德国 | DEU 4
+  server: 15.237.40.53
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
 - cipher: aes-128-gcm
   name: 🇬🇧[www.v2nodes.com] ss-GB-7957...
   password: shadowsocks
   port: 443
   server: 141.98.101.179
   type: ss
-- name: 🇺🇸US-198.98.53.130-0273 | 0.177MB
-  server: 198.98.53.130
+- name: 🇩🇪 德国 | DEU 6
+  server: 18.135.5.239
   port: 443
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 🇯🇵JP-84.247.155.196-0245 | 0.261MB
+  server: 84.247.155.196
+  port: 80
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
 - cipher: aes-128-gcm
-  name: '🏳[www.v2nodes.com] ss- #2'
+  name: '🏳[www.v2nodes.com] ss- #3'
   password: shadowsocks
   port: 443
-  server: 141.98.101.181
+  server: 141.98.101.182
   type: ss
-- cipher: aes-128-gcm
-  name: 🇬🇧[www.v2nodes.com] ss-GB-8004...
-  password: shadowsocks
+- name: 🇺🇸US-15.204.247.244-0234 | 5.451MB
+  server: 15.204.247.244
   port: 443
-  server: 141.98.101.178
   type: ss
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -65,18 +67,30 @@ proxies:
   type: hysteria
   udp: true
   up: 20
-- cipher: chacha20-ietf-poly1305
-  name: 🇬🇧[www.v2nodes.com] ss-GB-1625...
-  password: n87cM0Lv7Y3T
+- name: 🇺🇸US-198.98.53.130-0273 | 0.177MB
+  server: 198.98.53.130
   port: 443
-  server: 66.163.117.245
   type: ss
-- cipher: aes-128-gcm
-  name: '🏳[www.v2nodes.com] ss- #3'
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+- name: 🇳🇱NL-108.181.124.226-0125 | 113.479MB
+  server: 108.181.124.226
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+- name: 🇳🇱NL-109.201.152.181-0126 | 41.569MB
+  server: 109.201.152.181
+  port: 443
+  type: ss
+  cipher: aes-128-cfb
   password: shadowsocks
+- name: 🇺🇸US-173.244.56.6-0172 | 49.004MB
+  server: 173.244.56.6
   port: 443
-  server: 141.98.101.182
   type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -84,53 +98,43 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇳🇱NL-109.201.152.181-0126 | 41.569MB
-  server: 109.201.152.181
+- name: 🇩🇪 德国 | DEU 8
+  server: 172.104.231.229
   port: 443
   type: ss
-  cipher: aes-128-cfb
-  password: shadowsocks
-- name: 🇳🇱 荷兰 | NLD 2
-  server: 109.66.98.46
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  servername: 15b171g.nl7.h1clayd.click
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 5b79e8a94241
+  cipher: chacha20-ietf-poly1305
+  password: xALPnQ4lrtg4dyGGhgP9eReyi9BsT18UjGQckcg1RkM=
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  password: qItG8SueYQcP
+- name: 🇩🇪DE_2|1.5MB/s
   port: 443
-  server: 108.181.121.170
-  type: ss
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱[www.v2nodes.com] ss-NL-1510...
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 443
   server: 82.38.31.162
   type: ss
-- name: 🇳🇱 荷兰 | NLD 5
-  server: 79.182.72.116
+- cipher: aes-128-gcm
+  name: 🇬🇧[www.v2nodes.com] ss-GB-8004...
+  password: shadowsocks
   port: 443
-  type: vless
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
-  tls: true
-  reality-opts:
-    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
-    short-id: fa70d1e471ada5da
-  servername: 4cbbbbt.nl28.hopnode.icu
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
+  server: 141.98.101.178
+  type: ss
+- cipher: aes-128-gcm
+  name: '🏳[www.v2nodes.com] ss- #2'
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.181
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1625...
+  password: n87cM0Lv7Y3T
+  port: 443
+  server: 66.163.117.245
+  type: ss
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -149,18 +153,20 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: 3eOFeNssde7PYYMv
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1389...
-  password: CJmTCCx7Ltud
-  port: 443
-  server: 108.181.122.170
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  password: aduB9HGxQHjA2SBMRjkHX6
-  port: 443
-  server: 102.37.156.224
-  type: ss
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA-2
+  port: 11008
+  protocol: udp
+  server: 38.6.222.131
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
 - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
   network: ws
   port: 443
@@ -173,32 +179,6 @@ proxies:
     headers:
       Host: orc.a56.me
     path: /cdnws
-- name: 🇯🇵JP-84.247.155.196-0245 | 0.261MB
-  server: 84.247.155.196
-  port: 80
-  type: ss
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-- name: 🇺🇸US-15.204.247.244-0234 | 5.451MB
-  server: 15.204.247.244
-  port: 443
-  type: ss
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-- name: 🇺🇸 美国 | USA
-  server: 38.6.222.131
-  port: 11008
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
 - client-fingerprint: chrome
   name: '🇺🇸 美国 | USA #10'
   network: ws
@@ -244,21 +224,6 @@ proxies:
     headers:
       Host: jamph131-1228.pages.dev
 - type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (2)
-  server: 91.193.58.195
-  port: 443
-  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
-  udp: true
-  tls: true
-  servername: jamph131-1228.pages.dev
-  sni: jamph131-1228.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: Telegram-WangCai2🇨🇳
-    headers:
-      Host: jamph131-1228.pages.dev
-- type: vless
   name: 🇭🇰HK香港節點丨yoyapai.com
   server: 91.193.58.93
   port: 443
@@ -273,30 +238,59 @@ proxies:
     path: Telegram-WangCai2🇨🇳
     headers:
       Host: jamph131-1228.pages.dev
+- type: vless
+  name: 🇭🇰HK香港節點丨yoyapai.com (2)
+  server: 91.193.58.195
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- name: 🇺🇸 美国 | USA 18
+  server: 104.18.1.1
+  port: 443
+  type: vless
+  uuid: fecaa28f-119e-47de-a80d-dc7c4a0b7b82
+  tls: true
+  servername: hzzxxy.online
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: hzzxxy.online
+  udp: true
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
-  - 🇩🇪DE_2|1.5MB/s
-  - 🇺🇸US-173.244.56.6-0172 | 49.004MB
   - 🇺🇸US-173.244.56.9-0189 | 40.507MB
+  - 🇩🇪 德国 | DEU 4
   - 🇬🇧[www.v2nodes.com] ss-GB-7957...
-  - 🇺🇸US-198.98.53.130-0273 | 0.177MB
-  - '🏳[www.v2nodes.com] ss- #2'
-  - 🇬🇧[www.v2nodes.com] ss-GB-8004...
-  - 🇺🇸 美国 | USA 2-2
-  - 🇬🇧[www.v2nodes.com] ss-GB-1625...
+  - 🇩🇪 德国 | DEU 6
+  - 🇯🇵JP-84.247.155.196-0245 | 0.261MB
   - '🏳[www.v2nodes.com] ss- #3'
-  - US_speednode_0027
+  - 🇺🇸US-15.204.247.244-0234 | 5.451MB
+  - 🇺🇸 美国 | USA 2-2
+  - 🇺🇸US-198.98.53.130-0273 | 0.177MB
+  - 🇳🇱NL-108.181.124.226-0125 | 113.479MB
   - 🇳🇱NL-109.201.152.181-0126 | 41.569MB
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  - 🇺🇸US-173.244.56.6-0172 | 49.004MB
+  - US_speednode_0027
+  - 🇩🇪 德国 | DEU 8
+  - 🇩🇪DE_2|1.5MB/s
   - 🇳🇱[www.v2nodes.com] ss-NL-1510...
-  - 🇳🇱 荷兰 | NLD 5
+  - 🇬🇧[www.v2nodes.com] ss-GB-8004...
+  - '🏳[www.v2nodes.com] ss- #2'
+  - 🇬🇧[www.v2nodes.com] ss-GB-1625...
   - 'https://a*******9.com #2'
-  - 🇯🇵JP-84.247.155.196-0271 | 0.362MB
-  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
-  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -306,8 +300,8 @@ proxy-groups:
   proxies:
   - 🇭🇰HK香港節點丨yoyapai.com (4)
   - 🇭🇰HK香港節點丨yoyapai.com (3)
-  - 🇭🇰HK香港節點丨yoyapai.com (2)
   - 🇭🇰HK香港節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (2)
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -315,8 +309,8 @@ proxy-groups:
 - name: JP-POOL
   type: url-test
   proxies:
-  - 🇯🇵JP-84.247.155.196-0271 | 0.362MB
   - 🇯🇵JP-84.247.155.196-0245 | 0.261MB
+  - 🇯🇵JP-84.247.155.196-0271 | 0.362MB
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -324,13 +318,14 @@ proxy-groups:
 - name: US-POOL
   type: url-test
   proxies:
-  - 🇺🇸US-173.244.56.6-0172 | 49.004MB
   - 🇺🇸US-173.244.56.9-0189 | 40.507MB
-  - 🇺🇸US-198.98.53.130-0273 | 0.177MB
-  - 🇺🇸 美国 | USA 2-2
   - 🇺🇸US-15.204.247.244-0234 | 5.451MB
-  - 🇺🇸 美国 | USA
+  - 🇺🇸 美国 | USA 2-2
+  - 🇺🇸US-198.98.53.130-0273 | 0.177MB
+  - 🇺🇸US-173.244.56.6-0172 | 49.004MB
+  - 🇺🇸 美国 | USA-2
   - '🇺🇸 美国 | USA #10'
+  - 🇺🇸 美国 | USA 18
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -338,21 +333,21 @@ proxy-groups:
 - name: AI-POOL
   type: url-test
   proxies:
-  - 🇩🇪DE_2|1.5MB/s
-  - 🇺🇸US-173.244.56.6-0172 | 49.004MB
   - 🇺🇸US-173.244.56.9-0189 | 40.507MB
+  - 🇩🇪 德国 | DEU 4
   - 🇬🇧[www.v2nodes.com] ss-GB-7957...
-  - 🇺🇸US-198.98.53.130-0273 | 0.177MB
-  - '🏳[www.v2nodes.com] ss- #2'
-  - 🇬🇧[www.v2nodes.com] ss-GB-8004...
-  - 🇺🇸 美国 | USA 2-2
-  - 🇬🇧[www.v2nodes.com] ss-GB-1625...
+  - 🇩🇪 德国 | DEU 6
+  - 🇯🇵JP-84.247.155.196-0245 | 0.261MB
   - '🏳[www.v2nodes.com] ss- #3'
-  - US_speednode_0027
+  - 🇺🇸US-15.204.247.244-0234 | 5.451MB
+  - 🇺🇸 美国 | USA 2-2
+  - 🇺🇸US-198.98.53.130-0273 | 0.177MB
+  - 🇳🇱NL-108.181.124.226-0125 | 113.479MB
   - 🇳🇱NL-109.201.152.181-0126 | 41.569MB
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - 🇺🇸US-173.244.56.6-0172 | 49.004MB
+  - US_speednode_0027
+  - 🇩🇪 德国 | DEU 8
+  - 🇩🇪DE_2|1.5MB/s
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -360,19 +355,20 @@ proxy-groups:
 - name: STREAM-POOL
   type: url-test
   proxies:
-  - 🇺🇸US-173.244.56.6-0172 | 49.004MB
-  - 🇭🇰HK香港節點丨yoyapai.com (4)
   - 🇺🇸US-173.244.56.9-0189 | 40.507MB
-  - 🇺🇸US-198.98.53.130-0273 | 0.177MB
-  - 🇺🇸 美国 | USA 2-2
-  - 🇭🇰HK香港節點丨yoyapai.com (3)
-  - 🇭🇰HK香港節點丨yoyapai.com (2)
-  - 🇭🇰HK香港節點丨yoyapai.com
-  - 🇯🇵JP-84.247.155.196-0271 | 0.362MB
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
   - 🇯🇵JP-84.247.155.196-0245 | 0.261MB
   - 🇺🇸US-15.204.247.244-0234 | 5.451MB
-  - 🇺🇸 美国 | USA
+  - 🇺🇸 美国 | USA 2-2
+  - 🇺🇸US-198.98.53.130-0273 | 0.177MB
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇺🇸US-173.244.56.6-0172 | 49.004MB
+  - 🇭🇰HK香港節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇯🇵JP-84.247.155.196-0271 | 0.362MB
+  - 🇺🇸 美国 | USA-2
+  - 🇺🇸 美国 | USA 18
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
   - '🇺🇸 美国 | USA #10'
   url: https://www.gstatic.com/generate_204
   interval: 300
