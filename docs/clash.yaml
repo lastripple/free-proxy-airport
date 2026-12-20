@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v8
-generated-at: '2026-12-20T10:17:16.745439+00:00'
+generated-at: '2026-12-20T10:48:44.444168+00:00'
 proxies:
 - name: 🇺🇸US-173.244.56.9-0297 | 164.183MB
   server: 173.244.56.9
@@ -35,12 +35,12 @@ proxies:
   type: hysteria
   udp: true
   up: 20
-- name: 🇩🇪DE_11|2.1MB/s
+- name: 🇳🇱NL-108.181.122.170-0179 | 82.266MB
+  server: 108.181.122.170
   port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: CJmTCCx7Ltud
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -54,18 +54,18 @@ proxies:
   type: ss
   cipher: aes-128-cfb
   password: shadowsocks
+- name: 🇩🇪DE_11|2.1MB/s
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱[www.v2nodes.com] ss-NL-1510...
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 443
   server: 82.38.31.162
   type: ss
-- name: 🇳🇱NL-108.181.122.170-0179 | 82.266MB
-  server: 108.181.122.170
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: CJmTCCx7Ltud
 - cipher: chacha20-ietf-poly1305
   name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
   password: qItG8SueYQcP
@@ -89,19 +89,6 @@ proxies:
   type: hysteria
   up: '100'
   x-toolall-mihomo: true
-- cipher: chacha20-ietf-poly1305
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
-  password: n87cM0Lv7Y3T
-  port: 443
-  server: 66.163.117.245
-  type: ss
-- name: 🇺🇸US_13|1.4MB/s
-  port: 443
-  server: 149.34.248.65
-  skip-cert-verify: true
-  sni: 149.34.248.65
-  tls: true
-  type: http
 - type: vless
   name: 🇪🇸ES西班牙丨yoyapai.com
   server: 196.196.148.85
@@ -116,46 +103,6 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇪🇸ES_5|3.6MB/s
-  network: xhttp
-  port: 443
-  server: es1.efv.me
-  servername: es1.efv.me
-  tls: true
-  type: vless
-  udp: true
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  xhttp-opts:
-    host: es1.efv.me
-    mode: stream-one
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
-  xudp: true
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '20'
-  name: 🇫🇷FR_1|1.2MB/s
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  password: aduB9HGxQHjA2SBMRjkHX6
-  port: 443
-  server: 102.37.156.224
-  type: ss
-- name: BE_speednode_0001
-  port: 443
-  server: 146.70.123.98
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - type: vless
   name: 🇳🇱NL荷兰丨yoyapai.com (7)
   server: 196.245.52.183
@@ -174,14 +121,71 @@ proxies:
   xhttp-opts:
     path: /d20896a4ce30
     mode: auto
-- name: DE_speednode_0003
-  password: None
-  port: 443
-  server: 149.36.50.1
+- alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  down: '20'
+  name: 🇫🇷FR_1|1.2MB/s
+  port: 55668
+  server: 195.154.44.227
   skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  password: aduB9HGxQHjA2SBMRjkHX6
+  port: 443
+  server: 102.37.156.224
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
+  password: n87cM0Lv7Y3T
+  port: 443
+  server: 66.163.117.245
+  type: ss
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: 'https://a*******9.com #2'
+  port: 33221
+  protocol: udp
+  server: 62.210.70.191
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
+- client-fingerprint: firefox
+  name: 🇩🇪DE_29|1.7MB/s
+  network: xhttp
+  port: 443
+  server: 89.169.90.10
+  servername: mws-nl.usel.pro
   tls: true
-  type: http
+  type: vless
   udp: true
+  uuid: 0762d8b1-f5b3-4637-a816-9355c040d25e
+  xhttp-opts:
+    host: mws-nl.usel.pro
+    mode: packet-up
+    no-grpc-header: true
+    path: /media/library/objects/
+    seq-key: chunk_id
+    seq-placement: query
+    session-key: auth
+    session-length: 16-32
+    session-placement: query
+    uplink-data-key: X-Playback-Token
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 50-150
+    x-padding-header: X-Padding
+    x-padding-key: x_padding
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: header
+  xudp: true
 - type: vless
   name: 🇭🇰HK香港節點丨yoyapai.com
   server: 91.193.58.93
@@ -198,8 +202,8 @@ proxies:
     headers:
       Host: jamph131-1228.pages.dev
 - type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (3)
-  server: 91.193.58.141
+  name: 🇭🇰HK香港節點丨yoyapai.com (4)
+  server: 91.193.58.117
   port: 443
   uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
   udp: true
@@ -228,8 +232,8 @@ proxies:
     headers:
       Host: jamph131-1228.pages.dev
 - type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (4)
-  server: 91.193.58.117
+  name: 🇭🇰HK香港節點丨yoyapai.com (3)
+  server: 91.193.58.141
   port: 443
   uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
   udp: true
@@ -249,23 +253,23 @@ proxy-groups:
   - 🇺🇸US-173.244.56.9-0297 | 164.183MB
   - 🇺🇸US-173.244.56.6-0311 | 160.206MB
   - 🇺🇸 美国 | USA 3-2
-  - 🇩🇪DE_11|2.1MB/s
+  - 🇳🇱NL-108.181.122.170-0179 | 82.266MB
   - US_speednode_0027
   - 🇳🇱NL-109.201.152.181-0250 | 57.758MB
+  - 🇩🇪DE_11|2.1MB/s
   - 🇳🇱[www.v2nodes.com] ss-NL-1510...
-  - 🇳🇱NL-108.181.122.170-0179 | 82.266MB
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
   - 🇳🇱NL-108.181.124.226-0165 | 75.112MB
   - 🇺🇸US_22|1.2MB/s
-  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
-  - 🇺🇸US_13|1.4MB/s
   - 🇪🇸ES西班牙丨yoyapai.com
-  - 🇪🇸ES_5|3.6MB/s
+  - 🇳🇱NL荷兰丨yoyapai.com (7)
   - 🇫🇷FR_1|1.2MB/s
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  - BE_speednode_0001
-  - 🇳🇱NL荷兰丨yoyapai.com (7)
-  - DE_speednode_0003
+  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
+  - 'https://a*******9.com #2'
+  - 🇩🇪DE_29|1.7MB/s
+  - 🇭🇰HK香港節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -274,9 +278,9 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇭🇰HK香港節點丨yoyapai.com
-  - 🇭🇰HK香港節點丨yoyapai.com (3)
-  - 🇭🇰HK香港節點丨yoyapai.com (2)
   - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -287,7 +291,7 @@ proxy-groups:
   - 🇺🇸US-173.244.56.9-0297 | 164.183MB
   - 🇺🇸US-173.244.56.6-0311 | 160.206MB
   - 🇺🇸 美国 | USA 3-2
-  - 🇩🇪DE_11|2.1MB/s
+  - 🇳🇱NL-108.181.122.170-0179 | 82.266MB
   - US_speednode_0027
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -300,7 +304,6 @@ proxy-groups:
   - 🇺🇸US-173.244.56.6-0311 | 160.206MB
   - 🇺🇸 美国 | USA 3-2
   - 🇺🇸US_22|1.2MB/s
-  - 🇺🇸US_13|1.4MB/s
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -311,18 +314,18 @@ proxy-groups:
   - 🇺🇸US-173.244.56.9-0297 | 164.183MB
   - 🇺🇸US-173.244.56.6-0311 | 160.206MB
   - 🇺🇸 美国 | USA 3-2
-  - 🇩🇪DE_11|2.1MB/s
+  - 🇳🇱NL-108.181.122.170-0179 | 82.266MB
   - US_speednode_0027
   - 🇳🇱NL-109.201.152.181-0250 | 57.758MB
+  - 🇩🇪DE_11|2.1MB/s
   - 🇳🇱[www.v2nodes.com] ss-NL-1510...
-  - 🇳🇱NL-108.181.122.170-0179 | 82.266MB
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
   - 🇳🇱NL-108.181.124.226-0165 | 75.112MB
   - 🇺🇸US_22|1.2MB/s
-  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
-  - 🇺🇸US_13|1.4MB/s
   - 🇪🇸ES西班牙丨yoyapai.com
-  - 🇪🇸ES_5|3.6MB/s
+  - 🇳🇱NL荷兰丨yoyapai.com (7)
+  - 🇫🇷FR_1|1.2MB/s
+  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -334,11 +337,10 @@ proxy-groups:
   - 🇺🇸US-173.244.56.6-0311 | 160.206MB
   - 🇺🇸 美国 | USA 3-2
   - 🇭🇰HK香港節點丨yoyapai.com
-  - 🇭🇰HK香港節點丨yoyapai.com (3)
-  - 🇭🇰HK香港節點丨yoyapai.com (2)
   - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
   - 🇺🇸US_22|1.2MB/s
-  - 🇺🇸US_13|1.4MB/s
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
