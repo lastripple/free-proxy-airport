@@ -7,20 +7,64 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v8
-generated-at: '2026-12-23T11:18:07.837004+00:00'
+generated-at: '2026-12-23T11:47:12.360496+00:00'
 proxies:
-- name: 🇩🇪DE_15|3.6MB/s
+- name: ProxyPool | 🇨🇿 捷克 | CZE
+  server: 189.74.118.19
   port: 443
-  server: 172.64.68.89
+  type: vless
+  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
+  tls: true
+  servername: api.visteno.site
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: r7Kp4mN9tQ2v
+  udp: true
+- name: 🇺🇸US-173.244.56.6-0157 | 80.02MB
+  server: 173.244.56.6
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱[www.v2nodes.com] ss-NL-1389...
   password: CJmTCCx7Ltud
   port: 443
   server: 108.181.122.170
   type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 443
+  server: 82.38.31.162
+  type: ss
+- name: 🇩🇪DE_15|3.6MB/s
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 11-2
+  port: 20022
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11
 - name: 🇺🇸 美国 | USA 6
   server: 45.128.131.24
   port: 443
@@ -35,31 +79,6 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1510...
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 82.38.31.162
-  type: ss
-- name: US_speednode_0027
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇺🇸US_23|1.7MB/s
-  port: 25673
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
 - name: 🇳🇱NL-108.181.124.226-0222 | 70.772MB
   server: 108.181.124.226
   port: 443
@@ -83,23 +102,18 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 3-2
-  port: 20022
-  server: 137.175.82.42
+  down: '100'
+  name: 🇺🇸US_8|1.2MB/s
+  password: dongtaiwang.com
+  port: 35678
+  server: 204.202.24.20
+  servername: www.bing.com
   skip-cert-verify: true
-  sni: bing.com
+  sni: www.bing.com
+  tls: true
   type: hysteria
-  up: 20
+  up: '100'
   x-toolall-mihomo: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #8'
-  password: kmq6zlsEyoXAkqLs2SzKL71SljY2ZKNbdAs/th+y3io=
-  port: 443
-  server: 108.133.99.62
-  type: ss
-  udp: true
 - name: 🇺🇸 美国 | USA 14
   server: workable-monster-18048-2053.box.upstash.dev
   port: 443
@@ -114,52 +128,13 @@ proxies:
     headers:
       Host: workable-monster-18048-2053.box.upstash.dev
   udp: true
-- type: vless
-  name: 🇳🇱NL荷兰丨yoyapai.com (6)
-  server: 196.245.52.183
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #8'
+  password: kmq6zlsEyoXAkqLs2SzKL71SljY2ZKNbdAs/th+y3io=
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  server: 108.133.99.62
+  type: ss
   udp: true
-  tls: true
-  servername: e60833x.nl7.h1clayd.click
-  sni: e60833x.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
-    short-id: 2d2598d60447a967
-  network: xhttp
-  xhttp-opts:
-    path: /d20896a4ce30
-    mode: auto
-- type: vless
-  name: 🇪🇸ES西班牙丨yoyapai.com
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  sni: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-- client-fingerprint: chrome
-  name: '🇷🇺 俄罗斯 | RUS #1'
-  network: xhttp
-  port: 443
-  server: es1.efv.me
-  servername: es1.efv.me
-  tls: true
-  type: vless
-  udp: true
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  xhttp-opts:
-    host: es1.efv.me
-    mode: stream-one
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
 - name: 🇨🇦 加拿大 | CAN
   server: 15.156.106.238
   port: 443
@@ -188,6 +163,20 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
+- client-fingerprint: chrome
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  network: xhttp
+  port: 443
+  server: es1.efv.me
+  servername: es1.efv.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+  xhttp-opts:
+    host: es1.efv.me
+    mode: stream-one
+    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
 - alpn:
   - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
@@ -203,48 +192,33 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '100'
-  name: 🇺🇸US_8|1.2MB/s
-  password: dongtaiwang.com
-  port: 35678
-  server: 204.202.24.20
-  servername: www.bing.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇫🇷 法国 | FRA 3
+  port: 24667
+  server: 62.210.124.132
   skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
+  sni: bing.com
   type: hysteria
-  up: '100'
-  x-toolall-mihomo: true
-- cipher: chacha20-ietf-poly1305
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #4'
-  password: n87cM0Lv7Y3T
+  up: 11
+- type: vless
+  name: 🇳🇱NL荷兰丨yoyapai.com (6)
+  server: 196.245.52.183
   port: 443
-  server: 66.163.117.245
-  type: ss
-- name: 🇺🇸 美国 | USA 13
-  server: 38.6.222.132
-  port: 11008
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 11-2
-  port: 20022
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: e60833x.nl7.h1clayd.click
+  sni: e60833x.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
+    short-id: 2d2598d60447a967
+  network: xhttp
+  xhttp-opts:
+    path: /d20896a4ce30
+    mode: auto
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -257,12 +231,6 @@ proxies:
   sni: bing.com
   type: hysteria
   up: 11
-- name: 🇺🇸US-173.244.56.6-0157 | 80.02MB
-  server: 173.244.56.6
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
 - alpn:
   - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
@@ -275,8 +243,33 @@ proxies:
   sni: bing.com
   type: hysteria
   up: 11
-- name: 🇺🇸 美国 | USA 4
-  server: 38.6.222.131
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: 🇺🇸US_23|1.7MB/s
+  port: 25673
+  protocol: udp
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 3-2
+  port: 20022
+  server: 137.175.82.42
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 20
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国 | USA 13
+  server: 38.6.222.132
   port: 11008
   type: hysteria
   auth_str: dongtaiwang.com
@@ -287,21 +280,6 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (2)
-  server: 91.193.58.195
-  port: 443
-  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
-  udp: true
-  tls: true
-  servername: jamph131-1228.pages.dev
-  sni: jamph131-1228.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: Telegram-WangCai2🇨🇳
-    headers:
-      Host: jamph131-1228.pages.dev
 - type: vless
   name: 🇭🇰HK香港節點丨yoyapai.com (3)
   server: 91.193.58.141
@@ -318,8 +296,8 @@ proxies:
     headers:
       Host: jamph131-1228.pages.dev
 - type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (4)
-  server: 91.193.58.117
+  name: 🇭🇰HK香港節點丨yoyapai.com (2)
+  server: 91.193.58.195
   port: 443
   uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
   udp: true
@@ -347,30 +325,57 @@ proxies:
     path: Telegram-WangCai2🇨🇳
     headers:
       Host: jamph131-1228.pages.dev
+- type: vless
+  name: 🇭🇰HK香港節點丨yoyapai.com (4)
+  server: 91.193.58.117
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- name: 🇺🇸 美国 | USA 4
+  server: 38.6.222.131
+  port: 11008
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
-  - 🇩🇪DE_15|3.6MB/s
-  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
-  - 🇺🇸 美国 | USA 6
-  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - ProxyPool | 🇨🇿 捷克 | CZE
+  - 🇺🇸US-173.244.56.6-0157 | 80.02MB
   - US_speednode_0027
-  - 🇺🇸US_23|1.7MB/s
+  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - 🇩🇪DE_15|3.6MB/s
+  - 🇺🇸 美国 | USA 11-2
+  - 🇺🇸 美国 | USA 6
   - 🇳🇱NL-108.181.124.226-0222 | 70.772MB
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
   - 🇯🇵 日本 | JPN 2
-  - 🇺🇸 美国 | USA 3-2
-  - '🇩🇪 德国 | DEU #8'
+  - 🇺🇸US_8|1.2MB/s
   - 🇺🇸 美国 | USA 14
-  - 🇳🇱NL荷兰丨yoyapai.com (6)
-  - 🇪🇸ES西班牙丨yoyapai.com
-  - '🇷🇺 俄罗斯 | RUS #1'
+  - '🇩🇪 德国 | DEU #8'
   - 🇨🇦 加拿大 | CAN
   - 🇦🇹 奥地利 | AUT
+  - '🇷🇺 俄罗斯 | RUS #1'
   - 🇫🇷 法国 | FRA 4
-  - 🇺🇸US_8|1.2MB/s
-  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #4'
+  - 🇫🇷 法国 | FRA 3
+  - 🇳🇱NL荷兰丨yoyapai.com (6)
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -378,10 +383,10 @@ proxy-groups:
 - name: HK-POOL
   type: url-test
   proxies:
-  - 🇭🇰HK香港節點丨yoyapai.com (2)
   - 🇭🇰HK香港節點丨yoyapai.com (3)
-  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (2)
   - 🇭🇰HK香港節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -397,16 +402,16 @@ proxy-groups:
 - name: US-POOL
   type: url-test
   proxies:
+  - 🇺🇸US-173.244.56.6-0157 | 80.02MB
+  - 🇺🇸 美国 | USA 11-2
   - 🇺🇸 美国 | USA 6
+  - 🇺🇸US_8|1.2MB/s
+  - 🇺🇸 美国 | USA 14
+  - 🇺🇸 美国 | USA 8-2
+  - 🇺🇸 美国 | USA 16
   - 🇺🇸US_23|1.7MB/s
   - 🇺🇸 美国 | USA 3-2
-  - 🇺🇸 美国 | USA 14
-  - 🇺🇸US_8|1.2MB/s
   - 🇺🇸 美国 | USA 13
-  - 🇺🇸 美国 | USA 11-2
-  - 🇺🇸 美国 | USA 8-2
-  - 🇺🇸US-173.244.56.6-0157 | 80.02MB
-  - 🇺🇸 美国 | USA 16
   - 🇺🇸 美国 | USA 4
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -415,21 +420,21 @@ proxy-groups:
 - name: AI-POOL
   type: url-test
   proxies:
-  - 🇩🇪DE_15|3.6MB/s
-  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
-  - 🇺🇸 美国 | USA 6
-  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - ProxyPool | 🇨🇿 捷克 | CZE
+  - 🇺🇸US-173.244.56.6-0157 | 80.02MB
   - US_speednode_0027
-  - 🇺🇸US_23|1.7MB/s
+  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - 🇩🇪DE_15|3.6MB/s
+  - 🇺🇸 美国 | USA 11-2
+  - 🇺🇸 美国 | USA 6
   - 🇳🇱NL-108.181.124.226-0222 | 70.772MB
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
   - 🇯🇵 日本 | JPN 2
-  - 🇺🇸 美国 | USA 3-2
-  - '🇩🇪 德国 | DEU #8'
+  - 🇺🇸US_8|1.2MB/s
   - 🇺🇸 美国 | USA 14
-  - 🇳🇱NL荷兰丨yoyapai.com (6)
-  - 🇪🇸ES西班牙丨yoyapai.com
-  - '🇷🇺 俄罗斯 | RUS #1'
+  - '🇩🇪 德国 | DEU #8'
+  - 🇨🇦 加拿大 | CAN
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -437,21 +442,21 @@ proxy-groups:
 - name: STREAM-POOL
   type: url-test
   proxies:
-  - 🇺🇸 美国 | USA 6
-  - 🇭🇰HK香港節點丨yoyapai.com (2)
-  - 🇭🇰HK香港節點丨yoyapai.com (3)
-  - 🇭🇰HK香港節點丨yoyapai.com (4)
-  - 🇺🇸US_23|1.7MB/s
-  - 🇯🇵 日本 | JPN 2
-  - 🇭🇰HK香港節點丨yoyapai.com
-  - 🇺🇸 美国 | USA 3-2
-  - 🇺🇸 美国 | USA 14
-  - 🇺🇸US_8|1.2MB/s
-  - 🇺🇸 美国 | USA 13
-  - 🇺🇸 美国 | USA 11-2
-  - 🇺🇸 美国 | USA 8-2
   - 🇺🇸US-173.244.56.6-0157 | 80.02MB
+  - 🇺🇸 美国 | USA 11-2
+  - 🇺🇸 美国 | USA 6
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇯🇵 日本 | JPN 2
+  - 🇺🇸US_8|1.2MB/s
+  - 🇺🇸 美国 | USA 14
+  - 🇺🇸 美国 | USA 8-2
   - 🇺🇸 美国 | USA 16
+  - 🇺🇸US_23|1.7MB/s
+  - 🇺🇸 美国 | USA 3-2
+  - 🇺🇸 美国 | USA 4
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
