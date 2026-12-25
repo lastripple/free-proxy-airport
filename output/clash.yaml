@@ -7,20 +7,28 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v8
-generated-at: '2026-12-25T17:46:05.805527+00:00'
+generated-at: '2026-12-25T18:20:07.038969+00:00'
 proxies:
-- name: ProxyPool | 🇺🇸 美国 | USA 4
-  server: 137.175.82.44
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  sni: bing.com
+- name: ProxyPool | 🇩🇪 德国 | DEU
+  server: 45.132.245.195
+  port: 57733
+  type: hysteria2
+  password: f50c6965-df53-46fb-8015-bb7633af6835
+  auth: f50c6965-df53-46fb-8015-bb7633af6835
+  sni: qq.edgeo.site
   skip-cert-verify: true
-  alpn:
+- alpn:
   - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 9
+  port: 20022
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11
 - name: ProxyPool | 🇺🇸 美国 | USA 9
   server: 137.175.82.42
   port: 20022
@@ -33,19 +41,18 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: US_speednode_0277
-  port: 443
-  server: 137.175.22.52
+- name: ProxyPool | 🇺🇸 美国 | USA 4
+  server: 137.175.82.44
+  port: 20022
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  sni: bing.com
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1389...
-  password: CJmTCCx7Ltud
-  port: 443
-  server: 108.181.122.170
-  type: ss
+  alpn:
+  - h3
 - name: US_speednode_0170
   port: 443
   server: 172.64.69.89
@@ -53,12 +60,39 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 🇳🇱NL-108.181.124.226-5769 | 87.522MB
+  server: 108.181.124.226
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱[www.v2nodes.com] ss-NL-1510...
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 443
   server: 82.38.31.162
   type: ss
+- name: US_speednode_0277
+  port: 443
+  server: 137.175.22.52
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0179
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0199
+  port: 443
+  server: 137.175.22.96
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: US_speednode_0232
   port: 443
   server: fan.365747.xyz
@@ -67,21 +101,6 @@ proxies:
   type: http
   udp: true
   username: bnVsbDpudWxs
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
-  network: ws
-  port: 443
-  server: 162.159.153.209
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
 - cipher: chacha20-ietf-poly1305
   name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
   password: n87cM0Lv7Y3T
@@ -94,40 +113,6 @@ proxies:
   port: 443
   server: 108.181.121.170
   type: ss
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  network: ws
-  port: 443
-  server: icook.hk
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #12'
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  port: 443
-  server: 18.170.86.246
-  type: ss
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_2|1.3MB/s
-  port: 35678
-  protocol: udp
-  server: 204.202.24.21
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
 - name: US_speednode_0191
   port: 443
   server: 23.133.176.14
@@ -150,13 +135,27 @@ proxies:
   type: hysteria
   up: '20'
   x-toolall-mihomo: true
-- name: US_speednode_0179
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸US_2|1.3MB/s
+  port: 35678
+  protocol: udp
+  server: 204.202.24.21
+  skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- name: US_speednode_0279
+  password: e4b72b531a2d10900519
   port: 443
-  server: 172.64.68.89
+  server: 162.243.146.243
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+  username: testuser1
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -175,15 +174,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0279
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 162.243.146.243
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: testuser1
 - name: US_speednode_0286
   port: 443
   server: 38.28.193.188
@@ -191,33 +181,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 9
-  port: 20022
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
-  network: ws
-  port: 443
-  server: www.hltv.org
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
 - name: 🇺🇸 美国 | USA 5
   server: 198.200.57.142
   port: 22335
@@ -230,33 +193,6 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
-  network: ws
-  port: 443
-  server: 172.64.150.17
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #10'
-  network: ws
-  port: 443
-  server: 104.19.0.1
-  servername: orc.a56.me
-  tls: true
-  type: vless
-  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
-  ws-opts:
-    headers:
-      Host: orc.a56.me
-    path: /cdnws
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -275,10 +211,10 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
   network: ws
   port: 443
-  server: 172.66.0.172
+  server: 172.64.150.17
   servername: xx.jimobenpao.com
   tls: true
   type: vless
@@ -291,25 +227,25 @@ proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
-  - ProxyPool | 🇺🇸 美国 | USA 4
+  - ProxyPool | 🇩🇪 德国 | DEU
+  - 🇺🇸 美国 | USA 9
   - ProxyPool | 🇺🇸 美国 | USA 9
-  - US_speednode_0277
-  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  - ProxyPool | 🇺🇸 美国 | USA 4
   - US_speednode_0170
+  - 🇳🇱NL-108.181.124.226-5769 | 87.522MB
   - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - US_speednode_0277
+  - US_speednode_0179
+  - US_speednode_0199
   - US_speednode_0232
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  - '🇩🇪 德国 | DEU #12'
-  - 🇺🇸US_2|1.3MB/s
   - US_speednode_0191
   - 🇺🇸US_3|1.0MB/s
-  - US_speednode_0179
+  - 🇺🇸US_2|1.3MB/s
+  - US_speednode_0279
   - 🇺🇸US_1|1.0MB/s
   - US_speednode_0289
-  - US_speednode_0279
   - US_speednode_0286
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -318,10 +254,10 @@ proxy-groups:
 - name: HK-POOL
   type: url-test
   proxies:
-  - ProxyPool | 🇺🇸 美国 | USA 4
+  - ProxyPool | 🇩🇪 德国 | DEU
+  - 🇺🇸 美国 | USA 9
   - ProxyPool | 🇺🇸 美国 | USA 9
-  - US_speednode_0277
-  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  - ProxyPool | 🇺🇸 美国 | USA 4
   - US_speednode_0170
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -330,10 +266,10 @@ proxy-groups:
 - name: JP-POOL
   type: url-test
   proxies:
-  - ProxyPool | 🇺🇸 美国 | USA 4
+  - ProxyPool | 🇩🇪 德国 | DEU
+  - 🇺🇸 美国 | USA 9
   - ProxyPool | 🇺🇸 美国 | USA 9
-  - US_speednode_0277
-  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  - ProxyPool | 🇺🇸 美国 | USA 4
   - US_speednode_0170
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -342,12 +278,12 @@ proxy-groups:
 - name: US-POOL
   type: url-test
   proxies:
-  - ProxyPool | 🇺🇸 美国 | USA 4
-  - ProxyPool | 🇺🇸 美国 | USA 9
-  - 🇺🇸US_2|1.3MB/s
-  - 🇺🇸US_3|1.0MB/s
-  - 🇺🇸US_1|1.0MB/s
   - 🇺🇸 美国 | USA 9
+  - ProxyPool | 🇺🇸 美国 | USA 9
+  - ProxyPool | 🇺🇸 美国 | USA 4
+  - 🇺🇸US_3|1.0MB/s
+  - 🇺🇸US_2|1.3MB/s
+  - 🇺🇸US_1|1.0MB/s
   - 🇺🇸 美国 | USA 5
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -356,21 +292,21 @@ proxy-groups:
 - name: AI-POOL
   type: url-test
   proxies:
-  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  - ProxyPool | 🇩🇪 德国 | DEU
+  - 🇺🇸 美国 | USA 9
+  - ProxyPool | 🇺🇸 美国 | USA 9
+  - ProxyPool | 🇺🇸 美国 | USA 4
   - US_speednode_0170
+  - 🇳🇱NL-108.181.124.226-5769 | 87.522MB
   - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - US_speednode_0277
+  - US_speednode_0179
+  - US_speednode_0199
   - US_speednode_0232
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  - '🇩🇪 德国 | DEU #12'
-  - 🇺🇸US_2|1.3MB/s
   - US_speednode_0191
   - 🇺🇸US_3|1.0MB/s
-  - ProxyPool | 🇺🇸 美国 | USA 4
-  - ProxyPool | 🇺🇸 美国 | USA 9
-  - US_speednode_0277
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -378,20 +314,15 @@ proxy-groups:
 - name: STREAM-POOL
   type: url-test
   proxies:
-  - ProxyPool | 🇺🇸 美国 | USA 4
-  - ProxyPool | 🇺🇸 美国 | USA 9
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  - 🇺🇸US_2|1.3MB/s
-  - 🇺🇸US_3|1.0MB/s
-  - 🇺🇸US_1|1.0MB/s
   - 🇺🇸 美国 | USA 9
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
-  - 🇺🇸 美国 | USA 5
+  - ProxyPool | 🇺🇸 美国 | USA 9
+  - ProxyPool | 🇺🇸 美国 | USA 4
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #10'
+  - 🇺🇸US_3|1.0MB/s
+  - 🇺🇸US_2|1.3MB/s
+  - 🇺🇸US_1|1.0MB/s
+  - 🇺🇸 美国 | USA 5
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
