@@ -7,26 +7,37 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v8
-generated-at: '2026-12-25T09:48:20.795551+00:00'
+generated-at: '2026-12-25T10:20:01.830678+00:00'
 proxies:
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇺🇸US_26|1.6MB/s
-  port: 25673
-  protocol: udp
-  server: 137.175.82.44
+- name: 🇳🇱 荷兰 | NLD
+  server: 172.239.237.61
+  port: 47751
+  type: hysteria2
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  sni: api.push.apple.com
   skip-cert-verify: true
-  sni: bing.com
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+- name: 🇺🇸 美国 | USA 9
+  server: 137.175.82.41
+  port: 20022
   type: hysteria
-  up: 11 Mbps
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1389...
-  password: CJmTCCx7Ltud
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: US_speednode_0027
   port: 443
-  server: 108.181.122.170
-  type: ss
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - cipher: chacha20-ietf-poly1305
   name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
   password: n87cM0Lv7Y3T
@@ -34,59 +45,24 @@ proxies:
   server: 66.163.117.245
   type: ss
 - cipher: chacha20-ietf-poly1305
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  password: CJmTCCx7Ltud
+  port: 443
+  server: 108.181.122.170
+  type: ss
+- name: US_speednode_0179
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: chacha20-ietf-poly1305
   name: 🇳🇱[www.v2nodes.com] ss-NL-1510...
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 443
   server: 82.38.31.162
   type: ss
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇺🇸US_27|1.3MB/s
-  port: 25672
-  protocol: udp
-  server: 137.175.82.43
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
-- name: 🇺🇸 美国 | USA 20
-  server: 173.245.49.24
-  port: 443
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  alpn:
-  - http/1.1
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-  udp: true
-- name: 🇳🇱NL-108.181.124.226-5769 | 87.522MB
-  server: 108.181.124.226
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 6daLqV3AjUb3
-- name: ProxyPool | 🇺🇸 美国 | USA 5
-  server: 162.159.237.72
-  port: 443
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-  udp: true
 - name: ProxyPool | 🇸🇬 新加坡 | SGP
   server: 172.64.152.138
   port: 443
@@ -103,132 +79,21 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
   udp: true
-- name: 🇺🇸 美国 | USA 19
-  server: 104.17.31.117
+- name: US_speednode_0199
   port: 443
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  alpn:
-  - http/1.1
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-  udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #4'
-  network: ws
-  port: 443
-  server: 104.18.37.154
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- name: ProxyPool | 🇺🇸 美国 | USA 14
-  server: 104.18.125.141
-  port: 443
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  alpn:
-  - http/1.1
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-  udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇳🇱 荷兰 | NLD #1'
-  network: ws
-  port: 443
-  server: icook.hk
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #4'
-  network: ws
-  port: 443
-  server: cu.877774.xyz
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- name: 🇩🇪 德国 | DEU 12
-  server: 18.170.86.246
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇸🇬 新加坡 | SGP 4-2
-  server: www.wto.org
-  port: 443
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  alpn:
-  - http/1.1
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-  udp: true
-- name: 🇸🇬 新加坡 | SGP 5-2
-  server: 172.64.151.178
-  port: 443
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-  udp: true
-- name: US_speednode_0027
-  port: 443
-  server: 172.64.69.89
+  server: 137.175.22.96
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: ProxyPool | 🇺🇸 美国 | USA 10
-  server: www.pcmag.com
+- cipher: chacha20-ietf-poly1305
+  name: '🏳[www.v2nodes.com] ss- #4'
+  password: qItG8SueYQcP
+  port: 443
+  server: 108.181.121.170
+  type: ss
+- name: 🇩🇪 德国 | DEU 7-2
+  server: www.musinsa.com
   port: 443
   type: vless
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
@@ -260,25 +125,118 @@ proxies:
       Host: xx.jimobenpao.com
     path: /
 - alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 20 Mbps
-  name: 🇺🇸US_24|1.2MB/s
-  port: 25674
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 20 Mbps
-- name: ProxyPool | 🇺🇸 美国 | USA 15
-  server: 104.17.157.168
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #3'
+  network: ws
+  port: 443
+  server: 188.164.248.143
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: ProxyPool | 🇺🇸 美国 | USA 14
+  server: 104.18.125.141
   port: 443
   type: vless
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   tls: true
   alpn:
   - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇱🇺 卢森堡 | LUX #2'
+  network: ws
+  port: 443
+  server: 104.25.245.106
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: US_speednode_0277
+  port: 443
+  server: 137.175.22.52
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇸🇬 新加坡 | SGP 3-2
+  server: 188.164.248.18
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #6'
+  network: ws
+  port: 443
+  server: 104.17.139.125
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: 🇳🇱NL-108.181.124.226-5769 | 87.522MB
+  server: 108.181.124.226
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+- name: 🇺🇸 美国 | USA 4
+  server: 104.18.93.7
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+- name: 🇸🇬 新加坡 | SGP 5-2
+  server: 172.64.151.178
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
   servername: xx.jimobenpao.com
   client-fingerprint: chrome
   network: ws
@@ -303,8 +261,114 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
-- name: 🇺🇸 美国 | USA 4
-  server: 104.18.93.7
+- name: 🇺🇸 美国 | USA 17
+  server: 104.17.136.107
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+- name: ProxyPool | 🇺🇸 美国 | USA 10
+  server: www.pcmag.com
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+- name: 🇺🇸 美国 | USA 18
+  server: 104.18.99.69
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #13'
+  network: ws
+  port: 443
+  server: 172.66.0.172
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: 🇺🇸 美国 | USA 11-2
+  server: www.price.com.hk
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+- name: 🇺🇸 美国 | USA 21
+  server: www.fiverr.com
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+- name: ProxyPool | 🇺🇸 美国 | USA 5
+  server: 162.159.237.72
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+  udp: true
+- name: 🇺🇸 美国 | USA 20
+  server: 173.245.49.24
   port: 443
   type: vless
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
@@ -335,27 +399,13 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
   udp: true
-- name: 🇺🇸 美国 | USA 11-2
-  server: www.price.com.hk
-  port: 443
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-  udp: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #13'
+  name: '🇺🇸 美国 | USA #4'
   network: ws
   port: 443
-  server: 172.66.0.172
+  server: cu.877774.xyz
   servername: xx.jimobenpao.com
   tls: true
   type: vless
@@ -365,97 +415,73 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
-- name: 🇺🇸 美国 | USA 18
-  server: 104.18.99.69
-  port: 443
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  alpn:
-  - http/1.1
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-  udp: true
 - alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #6'
-  network: ws
-  port: 443
-  server: 104.17.139.125
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- name: 🇺🇸 美国 | USA 21
-  server: www.fiverr.com
-  port: 443
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-  udp: true
-- name: 🇺🇸 美国 | USA 9
-  server: 137.175.82.41
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
   - h3
-- type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (3)
-  server: 91.193.58.141
+  auth-str: dongtaiwang.com
+  down: '100'
+  name: 🇺🇸US_1|1.1MB/s
+  port: 35678
+  server: 204.202.24.20
+  skip-cert-verify: true
+  type: hysteria
+  up: '100'
+  x-toolall-mihomo: true
+- name: 🇺🇸US_5|2.1MB/s
   port: 443
-  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
-  udp: true
+  server: 104.168.83.114
+  skip-cert-verify: true
   tls: true
-  servername: jamph131-1228.pages.dev
-  sni: jamph131-1228.pages.dev
-  skip-cert-verify: false
+  type: http
+- name: ProxyPool | 🇺🇸 美国 | USA 15
+  server: 104.17.157.168
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: Telegram-WangCai2🇨🇳
+    path: /
     headers:
-      Host: jamph131-1228.pages.dev
-- type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (4)
-  server: 91.193.58.117
-  port: 443
-  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+      Host: xx.jimobenpao.com
   udp: true
+- name: 🇺🇸 美国 | USA 19
+  server: 104.17.31.117
+  port: 443
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   tls: true
-  servername: jamph131-1228.pages.dev
-  sni: jamph131-1228.pages.dev
-  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: Telegram-WangCai2🇨🇳
+    path: /
     headers:
-      Host: jamph131-1228.pages.dev
+      Host: xx.jimobenpao.com
+  udp: true
 - type: vless
   name: 🇭🇰HK香港節點丨yoyapai.com (2)
   server: 91.193.58.195
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- type: vless
+  name: 🇭🇰HK香港節點丨yoyapai.com (3)
+  server: 91.193.58.141
   port: 443
   uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
   udp: true
@@ -483,39 +509,45 @@ proxies:
     path: Telegram-WangCai2🇨🇳
     headers:
       Host: jamph131-1228.pages.dev
-- name: 🇯🇵JP_2|1.4MB/s
+- type: vless
+  name: 🇭🇰HK香港節點丨yoyapai.com (4)
+  server: 91.193.58.117
   port: 443
-  server: fan.571589.xyz
-  skip-cert-verify: true
-  sni: fan.571589.xyz
-  tls: true
-  type: http
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
   udp: true
-  x-toolall-mihomo: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
-  - 🇺🇸US_26|1.6MB/s
-  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
-  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
-  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
-  - 🇺🇸US_27|1.3MB/s
-  - 🇺🇸 美国 | USA 20
-  - 🇳🇱NL-108.181.124.226-5769 | 87.522MB
-  - ProxyPool | 🇺🇸 美国 | USA 5
-  - ProxyPool | 🇸🇬 新加坡 | SGP
-  - 🇺🇸 美国 | USA 19
-  - '🇸🇬 新加坡 | SGP #4'
-  - ProxyPool | 🇺🇸 美国 | USA 14
-  - '🇳🇱 荷兰 | NLD #1'
-  - '🇺🇸 美国 | USA #4'
-  - 🇩🇪 德国 | DEU 12
-  - 🇸🇬 新加坡 | SGP 4-2
-  - 🇸🇬 新加坡 | SGP 5-2
+  - 🇳🇱 荷兰 | NLD
+  - 🇺🇸 美国 | USA 9
   - US_speednode_0027
-  - ProxyPool | 🇺🇸 美国 | USA 10
+  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
+  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  - US_speednode_0179
+  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - ProxyPool | 🇸🇬 新加坡 | SGP
+  - US_speednode_0199
+  - '🏳[www.v2nodes.com] ss- #4'
+  - 🇩🇪 德国 | DEU 7-2
   - '🇺🇸 美国 | USA #7'
+  - '🇸🇬 新加坡 | SGP #3'
+  - ProxyPool | 🇺🇸 美国 | USA 14
+  - '🇱🇺 卢森堡 | LUX #2'
+  - US_speednode_0277
+  - 🇸🇬 新加坡 | SGP 3-2
+  - '🇺🇸 美国 | USA #6'
+  - 🇳🇱NL-108.181.124.226-5769 | 87.522MB
+  - 🇺🇸 美国 | USA 4
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -523,10 +555,10 @@ proxy-groups:
 - name: HK-POOL
   type: url-test
   proxies:
-  - 🇭🇰HK香港節點丨yoyapai.com (3)
-  - 🇭🇰HK香港節點丨yoyapai.com (4)
   - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
   - 🇭🇰HK香港節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -534,7 +566,11 @@ proxy-groups:
 - name: JP-POOL
   type: url-test
   proxies:
-  - 🇯🇵JP_2|1.4MB/s
+  - 🇳🇱 荷兰 | NLD
+  - 🇺🇸 美国 | USA 9
+  - US_speednode_0027
+  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
+  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -542,26 +578,26 @@ proxy-groups:
 - name: US-POOL
   type: url-test
   proxies:
-  - 🇺🇸US_26|1.6MB/s
-  - 🇺🇸US_27|1.3MB/s
-  - 🇺🇸 美国 | USA 20
-  - ProxyPool | 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 19
-  - ProxyPool | 🇺🇸 美国 | USA 14
-  - '🇺🇸 美国 | USA #4'
-  - ProxyPool | 🇺🇸 美国 | USA 10
-  - '🇺🇸 美国 | USA #7'
-  - 🇺🇸US_24|1.2MB/s
-  - ProxyPool | 🇺🇸 美国 | USA 15
-  - '🇺🇸 美国 | USA #11'
-  - 🇺🇸 美国 | USA 4
-  - ProxyPool | 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 11-2
-  - '🇺🇸 美国 | USA #13'
-  - 🇺🇸 美国 | USA 18
-  - '🇺🇸 美国 | USA #6'
-  - 🇺🇸 美国 | USA 21
   - 🇺🇸 美国 | USA 9
+  - '🇺🇸 美国 | USA #7'
+  - ProxyPool | 🇺🇸 美国 | USA 14
+  - '🇺🇸 美国 | USA #6'
+  - 🇺🇸 美国 | USA 4
+  - '🇺🇸 美国 | USA #11'
+  - 🇺🇸 美国 | USA 17
+  - ProxyPool | 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 18
+  - '🇺🇸 美国 | USA #13'
+  - 🇺🇸 美国 | USA 11-2
+  - 🇺🇸 美国 | USA 21
+  - ProxyPool | 🇺🇸 美国 | USA 5
+  - 🇺🇸 美国 | USA 20
+  - ProxyPool | 🇺🇸 美国 | USA
+  - '🇺🇸 美国 | USA #4'
+  - 🇺🇸US_1|1.1MB/s
+  - 🇺🇸US_5|2.1MB/s
+  - ProxyPool | 🇺🇸 美国 | USA 15
+  - 🇺🇸 美国 | USA 19
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -569,21 +605,21 @@ proxy-groups:
 - name: AI-POOL
   type: url-test
   proxies:
-  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  - 🇳🇱 荷兰 | NLD
+  - 🇺🇸 美国 | USA 9
+  - US_speednode_0027
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
+  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  - US_speednode_0179
   - 🇳🇱[www.v2nodes.com] ss-NL-1510...
-  - 🇺🇸US_27|1.3MB/s
-  - 🇺🇸 美国 | USA 20
-  - ProxyPool | 🇺🇸 美国 | USA 5
   - ProxyPool | 🇸🇬 新加坡 | SGP
-  - 🇺🇸 美国 | USA 19
-  - '🇸🇬 新加坡 | SGP #4'
+  - US_speednode_0199
+  - '🏳[www.v2nodes.com] ss- #4'
+  - 🇩🇪 德国 | DEU 7-2
+  - '🇺🇸 美国 | USA #7'
+  - '🇸🇬 新加坡 | SGP #3'
   - ProxyPool | 🇺🇸 美国 | USA 14
-  - '🇳🇱 荷兰 | NLD #1'
-  - '🇺🇸 美国 | USA #4'
-  - 🇩🇪 德国 | DEU 12
-  - 🇺🇸US_26|1.6MB/s
-  - 🇳🇱NL-108.181.124.226-5769 | 87.522MB
+  - '🇱🇺 卢森堡 | LUX #2'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -591,21 +627,21 @@ proxy-groups:
 - name: STREAM-POOL
   type: url-test
   proxies:
-  - 🇺🇸US_26|1.6MB/s
-  - 🇺🇸US_27|1.3MB/s
-  - 🇭🇰HK香港節點丨yoyapai.com (3)
-  - 🇺🇸 美国 | USA 20
-  - 🇭🇰HK香港節點丨yoyapai.com (4)
-  - ProxyPool | 🇺🇸 美国 | USA 5
+  - 🇺🇸 美国 | USA 9
+  - 🇭🇰HK香港節點丨yoyapai.com (2)
   - ProxyPool | 🇸🇬 新加坡 | SGP
-  - 🇺🇸 美国 | USA 19
-  - '🇸🇬 新加坡 | SGP #4'
-  - ProxyPool | 🇺🇸 美国 | USA 14
-  - '🇺🇸 美国 | USA #4'
-  - 🇸🇬 新加坡 | SGP 4-2
-  - 🇸🇬 新加坡 | SGP 5-2
-  - ProxyPool | 🇺🇸 美国 | USA 10
   - '🇺🇸 美国 | USA #7'
+  - '🇸🇬 新加坡 | SGP #3'
+  - ProxyPool | 🇺🇸 美国 | USA 14
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇸🇬 新加坡 | SGP 3-2
+  - '🇺🇸 美国 | USA #6'
+  - 🇺🇸 美国 | USA 4
+  - 🇸🇬 新加坡 | SGP 5-2
+  - '🇺🇸 美国 | USA #11'
+  - 🇺🇸 美国 | USA 17
+  - ProxyPool | 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 18
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
