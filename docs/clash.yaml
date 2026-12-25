@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v8
-generated-at: '2026-12-25T21:19:29.606660+00:00'
+generated-at: '2026-12-25T21:49:34.819505+00:00'
 proxies:
 - name: ProxyPool | 🇺🇸 美国 | USA 9
   server: 137.175.82.42
@@ -21,14 +21,18 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: ProxyPool | 🇩🇪 德国 | DEU
-  server: 45.132.245.195
-  port: 57733
-  type: hysteria2
-  password: f50c6965-df53-46fb-8015-bb7633af6835
-  auth: f50c6965-df53-46fb-8015-bb7633af6835
-  sni: qq.edgeo.site
+- name: ProxyPool | 🇺🇸 美国 | USA 4
+  server: 137.175.82.44
+  port: 20022
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  sni: bing.com
   skip-cert-verify: true
+  alpn:
+  - h3
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -53,51 +57,6 @@ proxies:
   type: ss
   cipher: aes-128-gcm
   password: shadowsocks
-- name: ProxyPool | 🇺🇸 美国 | USA 4
-  server: 137.175.82.44
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1389...
-  password: CJmTCCx7Ltud
-  port: 443
-  server: 108.181.122.170
-  type: ss
-- name: US_speednode_0170
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
-  password: n87cM0Lv7Y3T
-  port: 443
-  server: 66.163.117.245
-  type: ss
-- name: US_speednode_0232
-  port: 443
-  server: fan.365747.xyz
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: bnVsbDpudWxs
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1510...
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 82.38.31.162
-  type: ss
 - name: US_speednode_0179
   port: 443
   server: 172.64.68.89
@@ -105,6 +64,30 @@ proxies:
   tls: true
   type: http
   udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 443
+  server: 82.38.31.162
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
+  password: n87cM0Lv7Y3T
+  port: 443
+  server: 66.163.117.245
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  password: CJmTCCx7Ltud
+  port: 443
+  server: 108.181.122.170
+  type: ss
+- name: 🇳🇱NL-109.201.152.181-8846 | 69.602MB
+  server: 109.201.152.181
+  port: 443
+  type: ss
+  cipher: aes-128-cfb
+  password: shadowsocks
 - name: US_speednode_0277
   port: 443
   server: 137.175.22.52
@@ -112,15 +95,9 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇳🇱NL-109.201.152.181-8846 | 69.602MB
-  server: 109.201.152.181
+- name: US_speednode_0170
   port: 443
-  type: ss
-  cipher: aes-128-cfb
-  password: shadowsocks
-- name: US_speednode_0199
-  port: 443
-  server: 137.175.22.96
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
@@ -134,10 +111,10 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
+  name: 🇸🇬[www.v2nodes.com] vless-SG-1...
   network: ws
   port: 443
-  server: 162.159.153.209
+  server: cu.877774.xyz
   servername: xx.jimobenpao.com
   tls: true
   type: vless
@@ -146,13 +123,50 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
+- name: US_speednode_0199
+  port: 443
+  server: 137.175.22.96
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0232
+  port: 443
+  server: fan.365747.xyz
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: bnVsbDpudWxs
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+  name: 🇮🇩[www.v2nodes.com] vless-ID-1...
   network: ws
   port: 443
-  server: 104.18.37.154
+  server: quasarzone.com
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: US_speednode_0191
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+  network: ws
+  port: 443
+  server: www.hltv.org
   servername: xx.jimobenpao.com
   tls: true
   type: vless
@@ -222,21 +236,6 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
-  network: ws
-  port: 443
-  server: www.hltv.org
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
   name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
   network: ws
   port: 443
@@ -254,25 +253,25 @@ proxy-groups:
   type: url-test
   proxies:
   - ProxyPool | 🇺🇸 美国 | USA 9
-  - ProxyPool | 🇩🇪 德国 | DEU
+  - ProxyPool | 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 9
   - 🇺🇸US-173.244.56.9-0227 | 66.199MB
   - 🇺🇸US-173.244.56.6-0220 | 71.033MB
-  - ProxyPool | 🇺🇸 美国 | USA 4
-  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
-  - US_speednode_0170
-  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
-  - US_speednode_0232
-  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
   - US_speednode_0179
-  - US_speednode_0277
+  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
+  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
   - 🇳🇱NL-109.201.152.181-8846 | 69.602MB
-  - US_speednode_0199
+  - US_speednode_0277
+  - US_speednode_0170
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+  - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - US_speednode_0199
+  - US_speednode_0232
+  - 🇮🇩[www.v2nodes.com] vless-ID-1...
+  - US_speednode_0191
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
   - JP_speednode_0046
-  - 🇺🇸US_3|1.0MB/s
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -281,7 +280,7 @@ proxy-groups:
   type: url-test
   proxies:
   - ProxyPool | 🇺🇸 美国 | USA 9
-  - ProxyPool | 🇩🇪 德国 | DEU
+  - ProxyPool | 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 9
   - 🇺🇸US-173.244.56.9-0227 | 66.199MB
   - 🇺🇸US-173.244.56.6-0220 | 71.033MB
@@ -293,7 +292,7 @@ proxy-groups:
   type: url-test
   proxies:
   - ProxyPool | 🇺🇸 美国 | USA 9
-  - ProxyPool | 🇩🇪 德国 | DEU
+  - ProxyPool | 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 9
   - 🇺🇸US-173.244.56.9-0227 | 66.199MB
   - 🇺🇸US-173.244.56.6-0220 | 71.033MB
@@ -305,10 +304,10 @@ proxy-groups:
   type: url-test
   proxies:
   - ProxyPool | 🇺🇸 美国 | USA 9
+  - ProxyPool | 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 9
   - 🇺🇸US-173.244.56.9-0227 | 66.199MB
   - 🇺🇸US-173.244.56.6-0220 | 71.033MB
-  - ProxyPool | 🇺🇸 美国 | USA 4
   - 🇺🇸US_3|1.0MB/s
   - 🇺🇸US_2|1.3MB/s
   - 🇺🇸US_1|1.0MB/s
@@ -320,21 +319,21 @@ proxy-groups:
 - name: AI-POOL
   type: url-test
   proxies:
-  - ProxyPool | 🇩🇪 德国 | DEU
-  - 🇺🇸 美国 | USA 9
   - 🇺🇸US-173.244.56.9-0227 | 66.199MB
   - 🇺🇸US-173.244.56.6-0220 | 71.033MB
-  - ProxyPool | 🇺🇸 美国 | USA 4
-  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
-  - US_speednode_0170
-  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
-  - US_speednode_0232
-  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
   - US_speednode_0179
-  - US_speednode_0277
+  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
+  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
   - 🇳🇱NL-109.201.152.181-8846 | 69.602MB
+  - US_speednode_0277
+  - US_speednode_0170
+  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  - 🇸🇬[www.v2nodes.com] vless-SG-1...
   - US_speednode_0199
   - ProxyPool | 🇺🇸 美国 | USA 9
+  - ProxyPool | 🇺🇸 美国 | USA 4
+  - 🇺🇸 美国 | USA 9
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -343,18 +342,17 @@ proxy-groups:
   type: url-test
   proxies:
   - ProxyPool | 🇺🇸 美国 | USA 9
+  - ProxyPool | 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 9
   - 🇺🇸US-173.244.56.9-0227 | 66.199MB
   - 🇺🇸US-173.244.56.6-0220 | 71.033MB
-  - ProxyPool | 🇺🇸 美国 | USA 4
+  - 🇸🇬[www.v2nodes.com] vless-SG-1...
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
   - 🇺🇸US_3|1.0MB/s
   - 🇺🇸US_2|1.3MB/s
   - 🇺🇸US_1|1.0MB/s
   - 🇺🇸 美国 | USA 5
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
