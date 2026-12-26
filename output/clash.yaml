@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v8
-generated-at: '2026-12-26T14:19:04.810131+00:00'
+generated-at: '2026-12-26T14:49:15.584202+00:00'
 proxies:
 - name: 🇺🇸US-173.244.56.9-6156 | 58.995MB
   server: 173.244.56.9
@@ -39,60 +39,6 @@ proxies:
   port: 443
   server: 141.98.101.178
   type: ss
-- name: US_speednode_0170
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
-  password: n87cM0Lv7Y3T
-  port: 443
-  server: 66.163.117.245
-  type: ss
-- name: US_speednode_0179
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
-  network: ws
-  port: 443
-  server: 172.64.150.17
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- cipher: chacha20-ietf-poly1305
-  name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  password: qItG8SueYQcP
-  port: 443
-  server: 108.181.121.170
-  type: ss
-- name: 🇳🇱NL-108.181.124.226-0232 | 82.412MB
-  server: 108.181.124.226
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 6daLqV3AjUb3
-- name: US_speednode_0191
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: 🇳🇱 荷兰 | NLD
   server: 172.233.38.91
   port: 47751
@@ -103,165 +49,26 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-- name: US_speednode_0289
-  port: 443
-  server: 3.224.225.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0279
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 162.243.146.243
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: testuser1
-- name: US_speednode_0298
-  port: 443
-  server: 64.98.50.100
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '🇸🇬 新加坡 | SGP #2'
-  network: ws
-  port: 443
-  server: 158.178.233.216
-  tls: false
-  type: vless
-  udp: true
-  uuid: 1b03a5f0-46c7-4e33-a019-6412935d58ef
-  ws-opts:
-    headers:
-      Host: 158.178.233.216
-    path: /
-- name: '🇩🇪 德国 | DEU #4'
-  network: ws
-  port: 443
-  server: 152.53.33.156
-  tls: false
-  type: vless
-  udp: true
-  uuid: 9056b54b-fee1-4c05-a7a2-bacfb296eb7a
-  ws-opts:
-    headers:
-      Host: 152.53.33.156
-    path: /
-- name: CA_speednode_0001
-  port: 443
-  server: 142.44.210.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  password: aduB9HGxQHjA2SBMRjkHX6
+  name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  password: qItG8SueYQcP
   port: 443
-  server: 102.37.156.224
+  server: 108.181.121.170
   type: ss
-- client-fingerprint: chrome
-  name: '🇪🇸 西班牙 | ESP #1'
-  network: xhttp
+- name: US_speednode_0179
   port: 443
-  server: es1.efv.me
-  servername: es1.efv.me
-  tls: true
-  type: vless
-  udp: true
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  xhttp-opts:
-    host: es1.efv.me
-    mode: stream-one
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '100'
-  name: 🇺🇸US_2|1023KB/s
-  port: 35678
-  server: 204.202.24.20
+  server: 172.64.68.89
   skip-cert-verify: true
-  type: hysteria
-  up: '100'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 20 Mbps
-  name: 🇺🇸US_1|1.1MB/s
-  port: 35678
-  protocol: udp
-  server: 204.202.24.21
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria
-  up: 20 Mbps
-  x-toolall-mihomo: true
-- name: 🇺🇸 美国 | USA 4
-  server: 9.247.54.226
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
-  reality-opts:
-    public-key: LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI
-    short-id: 9acff4d98e2fbcc6
-  servername: 35295cx.us8.h1clayd.click
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /1812842934d4
-    host: 35295cx.us8.h1clayd.click
+  type: http
   udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
-  network: ws
+- name: US_speednode_0170
   port: 443
-  server: www.hltv.org
-  servername: xx.jimobenpao.com
+  server: 172.64.69.89
+  skip-cert-verify: true
   tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
-  network: ws
-  port: 443
-  server: 104.18.37.154
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  network: ws
-  port: 443
-  server: 172.66.0.172
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
+  type: http
+  udp: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -273,51 +80,6 @@ proxies:
   tls: true
   type: vless
   udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
-  network: ws
-  port: 443
-  server: 162.159.153.209
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇸🇬[www.v2nodes.com] vless-SG-1...
-  network: ws
-  port: 443
-  server: cu.877774.xyz
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  network: ws
-  port: 443
-  server: icook.hk
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   ws-opts:
     headers:
@@ -339,6 +101,195 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  network: ws
+  port: 443
+  server: 172.66.0.172
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: 🇳🇱NL-108.181.124.226-0232 | 82.412MB
+  server: 108.181.124.226
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇸🇬[www.v2nodes.com] vless-SG-1...
+  network: ws
+  port: 443
+  server: cu.877774.xyz
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+  network: ws
+  port: 443
+  server: www.hltv.org
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: US_speednode_0191
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+  network: ws
+  port: 443
+  server: 104.18.37.154
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '100'
+  name: 🇺🇸US_2|1023KB/s
+  port: 35678
+  server: 204.202.24.20
+  skip-cert-verify: true
+  type: hysteria
+  up: '100'
+  x-toolall-mihomo: true
+- name: US_speednode_0289
+  port: 443
+  server: 3.224.225.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0298
+  port: 443
+  server: 64.98.50.100
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0279
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 162.243.146.243
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: testuser1
+- name: '🇸🇬 新加坡 | SGP #2'
+  network: ws
+  port: 443
+  server: 158.178.233.216
+  tls: false
+  type: vless
+  udp: true
+  uuid: 1b03a5f0-46c7-4e33-a019-6412935d58ef
+  ws-opts:
+    headers:
+      Host: 158.178.233.216
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
+  network: ws
+  port: 443
+  server: icook.hk
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 20 Mbps
+  name: 🇺🇸US_1|1.1MB/s
+  port: 35678
+  protocol: udp
+  server: 204.202.24.21
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria
+  up: 20 Mbps
+  x-toolall-mihomo: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
+  network: ws
+  port: 443
+  server: 162.159.153.209
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  auth_str: github.com/Alvin9999-newpac/fanqiang
+  down: 55
+  name: 🇺🇸 美国 | USA 8
+  port: 22335
+  server: 198.200.57.142
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+  network: ws
+  port: 443
+  server: 172.64.150.17
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
@@ -347,22 +298,22 @@ proxy-groups:
   - 🇺🇸US-173.244.56.6-6155 | 83.694MB
   - 🇺🇸 美国 | USA 3
   - 🇬🇧[www.v2nodes.com] ss-GB-8004...
-  - US_speednode_0170
-  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
-  - US_speednode_0179
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
-  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  - 🇳🇱NL-108.181.124.226-0232 | 82.412MB
-  - US_speednode_0191
   - 🇳🇱 荷兰 | NLD
+  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  - US_speednode_0179
+  - US_speednode_0170
+  - '🇺🇸 美国 | USA #2'
+  - '🇺🇸 美国 | USA #9'
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  - 🇳🇱NL-108.181.124.226-0232 | 82.412MB
+  - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+  - US_speednode_0191
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+  - 🇺🇸US_2|1023KB/s
   - US_speednode_0289
-  - US_speednode_0279
   - US_speednode_0298
-  - '🇸🇬 新加坡 | SGP #2'
-  - '🇩🇪 德国 | DEU #4'
-  - CA_speednode_0001
-  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  - '🇪🇸 西班牙 | ESP #1'
+  - US_speednode_0279
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -374,7 +325,7 @@ proxy-groups:
   - 🇺🇸US-173.244.56.6-6155 | 83.694MB
   - 🇺🇸 美国 | USA 3
   - 🇬🇧[www.v2nodes.com] ss-GB-8004...
-  - US_speednode_0170
+  - 🇳🇱 荷兰 | NLD
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -386,7 +337,7 @@ proxy-groups:
   - 🇺🇸US-173.244.56.6-6155 | 83.694MB
   - 🇺🇸 美国 | USA 3
   - 🇬🇧[www.v2nodes.com] ss-GB-8004...
-  - US_speednode_0170
+  - 🇳🇱 荷兰 | NLD
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -397,11 +348,11 @@ proxy-groups:
   - 🇺🇸US-173.244.56.9-6156 | 58.995MB
   - 🇺🇸US-173.244.56.6-6155 | 83.694MB
   - 🇺🇸 美国 | USA 3
-  - 🇺🇸US_2|1023KB/s
-  - 🇺🇸US_1|1.1MB/s
-  - 🇺🇸 美国 | USA 4
   - '🇺🇸 美国 | USA #2'
   - '🇺🇸 美国 | USA #9'
+  - 🇺🇸US_2|1023KB/s
+  - 🇺🇸US_1|1.1MB/s
+  - 🇺🇸 美国 | USA 8
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -413,17 +364,17 @@ proxy-groups:
   - 🇺🇸US-173.244.56.6-6155 | 83.694MB
   - 🇺🇸 美国 | USA 3
   - 🇬🇧[www.v2nodes.com] ss-GB-8004...
-  - US_speednode_0170
-  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
-  - US_speednode_0179
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
-  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  - 🇳🇱NL-108.181.124.226-0232 | 82.412MB
-  - US_speednode_0191
   - 🇳🇱 荷兰 | NLD
-  - US_speednode_0289
-  - US_speednode_0279
-  - US_speednode_0298
+  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  - US_speednode_0179
+  - US_speednode_0170
+  - '🇺🇸 美国 | USA #2'
+  - '🇺🇸 美国 | USA #9'
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  - 🇳🇱NL-108.181.124.226-0232 | 82.412MB
+  - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+  - US_speednode_0191
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -434,18 +385,18 @@ proxy-groups:
   - 🇺🇸US-173.244.56.9-6156 | 58.995MB
   - 🇺🇸US-173.244.56.6-6155 | 83.694MB
   - 🇺🇸 美国 | USA 3
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
   - '🇺🇸 美国 | USA #2'
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
+  - '🇺🇸 美国 | USA #9'
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
   - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+  - 🇺🇸US_2|1023KB/s
   - '🇸🇬 新加坡 | SGP #2'
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  - '🇺🇸 美国 | USA #9'
-  - 🇺🇸US_2|1023KB/s
   - 🇺🇸US_1|1.1MB/s
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
