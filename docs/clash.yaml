@@ -7,18 +7,8 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v8
-generated-at: '2026-12-29T11:20:09.231990+00:00'
+generated-at: '2026-12-29T11:49:37.292301+00:00'
 proxies:
-- name: 🇨🇦CA_1|2.6MB/s
-  obfs: salamander
-  obfs-password: KCxd7iT2uwrrWvLM
-  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
-  port: 8444
-  server: 66.70.179.198
-  skip-cert-verify: true
-  sni: vpn.local
-  type: hysteria2
-  x-toolall-mihomo: true
 - alpn:
   - h2
   client-fingerprint: firefox
@@ -50,122 +40,25 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 14-2
-  port: 25674
-  protocol: udp
-  server: 38.174.184.195
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
   down: 55
-  name: 🇺🇸 美国 | USA 6-2
-  port: 25672
-  protocol: udp
-  server: 137.175.82.43
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA-2
-  port: 25674
+  name: 🇺🇸 美国 | USA 2-2
+  port: 25671
   protocol: udp
   server: 137.175.82.41
   skip-cert-verify: true
   type: hysteria
   udp: true
-  up: 20
-- name: US_speednode_0179
-  port: 443
-  server: 172.64.68.89
+  up: 11
+- name: 🇨🇦CA_1|2.6MB/s
+  obfs: salamander
+  obfs-password: KCxd7iT2uwrrWvLM
+  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
+  port: 8444
+  server: 66.70.179.198
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 7-2
-  port: 20022
-  protocol: udp
-  server: 137.175.82.43
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
-- cipher: chacha20-ietf-poly1305
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
-  password: n87cM0Lv7Y3T
-  port: 443
-  server: 66.163.117.245
-  type: ss
-- name: 🇳🇱NL-109.201.152.181-8331 | 73.89MB
-  server: 109.201.152.181
-  port: 443
-  type: ss
-  cipher: aes-128-cfb
-  password: shadowsocks
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1510...
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 82.38.31.162
-  type: ss
-- name: 🇩🇪DE_14|1.9MB/s|K001-260618
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
+  sni: vpn.local
+  type: hysteria2
   x-toolall-mihomo: true
-- name: US_speednode_0170
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN 2
-  server: 69.8.139.155
-  port: 443
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: ppVexAOsbUYHV3830aqetPR8GPsdT8rXr7bnOiWcwrs=
-  udp: true
-- name: 🇩🇪DE_6|3.0MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇪🇸 西班牙 | ESP
-  server: 35.42.47.143
-  port: 80
-  type: vless
-  uuid: ff1c539d-1ec9-43c6-855e-46167eed6a46
-  tls: false
-  servername: 35.42.47.143
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - name: 🇺🇸 美国 | USA 8
   server: 137.175.82.41
   port: 25672
@@ -179,6 +72,64 @@ proxies:
   alpn:
   - h3
   udp: true
+- name: US_speednode_0170
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_14|1.9MB/s|K001-260618
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇳🇱NL-109.201.152.181-8331 | 73.89MB
+  server: 109.201.152.181
+  port: 443
+  type: ss
+  cipher: aes-128-cfb
+  password: shadowsocks
+- cipher: chacha20-ietf-poly1305
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
+  password: n87cM0Lv7Y3T
+  port: 443
+  server: 66.163.117.245
+  type: ss
+- name: 🇩🇪DE_6|3.0MB/s
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 443
+  server: 82.38.31.162
+  type: ss
+- name: 🇹🇼 🇨🇳 台湾 | TWN 2
+  server: 69.8.139.155
+  port: 443
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: ppVexAOsbUYHV3830aqetPR8GPsdT8rXr7bnOiWcwrs=
+  udp: true
+- name: US_speednode_0179
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: 🇩🇪 德国 | DEU 5
   server: 8.211.53.194
   port: 443
@@ -186,6 +137,25 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
+- name: 🇪🇸 西班牙 | ESP
+  server: 35.42.47.143
+  port: 80
+  type: vless
+  uuid: ff1c539d-1ec9-43c6-855e-46167eed6a46
+  tls: false
+  servername: 35.42.47.143
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇺🇸US_18|3.0MB/s|K001-260618
+  port: 443
+  server: 167.88.60.242
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - name: 🇩🇪 德国 | DEU 6
   server: 8.209.65.214
   port: 443
@@ -193,6 +163,79 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
+- name: 🇳🇱NL-108.181.124.226-0203 | 86.122MB
+  server: 108.181.124.226
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+- name: US_speednode_0191
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 14-2
+  port: 25674
+  protocol: udp
+  server: 38.174.184.195
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 20
+- name: 🇺🇸US_34|1.1MB/s|R002-260618
+  password: 'null'
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sni: 23.133.176.14
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 6-2
+  port: 25672
+  protocol: udp
+  server: 137.175.82.43
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 11
+- name: 🇺🇸US_19|1.9MB/s
+  port: 443
+  server: 149.34.248.65
+  skip-cert-verify: true
+  sni: 149.34.248.65
+  tls: true
+  type: http
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_30|1.7MB/s
+  password: dongtaiwang.com
+  port: 45678
+  server: 137.175.82.41
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
 - name: 🇺🇸 美国 | USA 11
   server: 137.175.82.44
   port: 25673
@@ -206,21 +249,30 @@ proxies:
   alpn:
   - h3
   udp: true
-- name: 🇺🇸 美国 | USA 10
-  server: ghus02.westmgreen.com
-  port: 443
-  type: vmess
-  uuid: 36a46755-2336-464f-8d9a-463cb6470f01
-  alterId: 0
-  cipher: auto
-  tls: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA-2
+  port: 25674
+  protocol: udp
+  server: 137.175.82.41
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: ghus02.westmgreen.com
+  type: hysteria
   udp: true
+  up: 20
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸US_37|1.1MB/s
+  port: 20022
+  server: 137.175.82.42
+  skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -240,109 +292,15 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
-  down: 100
-  name: 🇺🇸 美国 | USA 10-2
-  port: 35678
-  protocol: udp
-  server: 204.202.24.20
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 100
-- name: 🇺🇸US_34|1.1MB/s|R002-260618
-  password: 'null'
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sni: 23.133.176.14
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
   down: 20
-  name: 🇺🇸 美国 | USA 13
+  name: 🇺🇸 美国 | USA 7-2
   port: 20022
   protocol: udp
-  server: 38.174.184.194
+  server: 137.175.82.43
   skip-cert-verify: true
   type: hysteria
   udp: true
   up: 20
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_9|1.4MB/s
-  password: dongtaiwang.com
-  port: 35678
-  server: 204.202.24.21
-  servername: www.bing.com
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 11-2
-  port: 35678
-  protocol: udp
-  server: 204.202.24.21
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 12-2
-  port: 35678
-  protocol: udp
-  server: 204.202.24.22
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 2-2
-  port: 25671
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_30|1.7MB/s
-  password: dongtaiwang.com
-  port: 45678
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
 - name: 🇯🇵 日本 | JPN
   server: JP032009.ssgreen.org
   port: 443
@@ -361,6 +319,19 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 8-2
+  port: 11008
+  protocol: udp
+  server: 38.6.222.132
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 11
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
   down: '20'
   name: 🇺🇸US_31|1.4MB/s
   password: dongtaiwang.com
@@ -376,36 +347,56 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_37|1.1MB/s
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 13
   port: 20022
-  server: 137.175.82.42
+  protocol: udp
+  server: 38.174.184.194
   skip-cert-verify: true
   type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- name: 🇭🇰 香港 | HKG
-  server: tool.toolfable.com
-  port: 443
-  type: vless
-  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
-  tls: true
-  alpn:
-  - http/1.1
-  servername: tool.toolfable.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /70079ed6b1a3
-    headers:
-      Host: tool.toolfable.com
   udp: true
-- name: 🇯🇵JP_5|1.2MB/s
+  up: 20
+- name: 🇯🇵JP_4|1.4MB/s
   port: 443
-  server: 14.137.237.91
+  server: fan.571589.xyz
   skip-cert-verify: true
+  sni: fan.571589.xyz
   tls: true
   type: http
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 12-2
+  port: 35678
+  protocol: udp
+  server: 204.202.24.22
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 20
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 100
+  name: 🇺🇸 美国 | USA 10-2
+  port: 35678
+  protocol: udp
+  server: 204.202.24.20
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 100
+- name: 🇯🇵JP_2|1.4MB/s
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - type: vless
   name: 🇭🇰HK香港節點丨yoyapai.com (4)
   server: 91.193.58.117
@@ -436,26 +427,11 @@ proxies:
     path: Telegram-WangCai2🇨🇳
     headers:
       Host: jamph131-1228.pages.dev
-- type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (2)
-  server: 91.193.58.195
-  port: 443
-  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
-  udp: true
-  tls: true
-  servername: jamph131-1228.pages.dev
-  sni: jamph131-1228.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: Telegram-WangCai2🇨🇳
-    headers:
-      Host: jamph131-1228.pages.dev
-- name: 🇺🇸 美国 | USA 2
-  server: ghus06.westmgreen.com
+- name: 🇺🇸 美国 | USA 10
+  server: ghus02.westmgreen.com
   port: 443
   type: vmess
-  uuid: 40a86ab1-d033-40b1-b28b-129a573eb56d
+  uuid: 36a46755-2336-464f-8d9a-463cb6470f01
   alterId: 0
   cipher: auto
   tls: true
@@ -464,39 +440,54 @@ proxies:
   ws-opts:
     path: /wes
     headers:
-      Host: ghus06.westmgreen.com
+      Host: ghus02.westmgreen.com
   udp: true
-- name: 🇯🇵JP_4|1.4MB/s
+- name: 🇯🇵JP_5|1.2MB/s
   port: 443
-  server: fan.571589.xyz
+  server: 14.137.237.91
   skip-cert-verify: true
-  sni: fan.571589.xyz
   tls: true
   type: http
+- name: 🇭🇰 香港 | HKG
+  server: tool.toolfable.com
+  port: 443
+  type: vless
+  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: tool.toolfable.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /70079ed6b1a3
+    headers:
+      Host: tool.toolfable.com
+  udp: true
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
-  - 🇨🇦CA_1|2.6MB/s
   - 🇳🇱 荷兰 | NLD-3
   - 🇺🇸US-173.244.56.9-5501 | 83.242MB
   - 🇺🇸US-173.244.56.6-5474 | 77.683MB
-  - 🇺🇸 美国 | USA 14-2
-  - 🇺🇸 美国 | USA 6-2
-  - 🇺🇸 美国 | USA-2
-  - US_speednode_0179
-  - 🇺🇸 美国 | USA 7-2
-  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
-  - 🇳🇱NL-109.201.152.181-8331 | 73.89MB
-  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
-  - 🇩🇪DE_14|1.9MB/s|K001-260618
-  - US_speednode_0170
-  - 🇹🇼 🇨🇳 台湾 | TWN 2
-  - 🇩🇪DE_6|3.0MB/s
-  - 🇪🇸 西班牙 | ESP
+  - 🇺🇸 美国 | USA 2-2
+  - 🇨🇦CA_1|2.6MB/s
   - 🇺🇸 美国 | USA 8
+  - US_speednode_0170
+  - 🇩🇪DE_14|1.9MB/s|K001-260618
+  - 🇳🇱NL-109.201.152.181-8331 | 73.89MB
+  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
+  - 🇩🇪DE_6|3.0MB/s
+  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - 🇹🇼 🇨🇳 台湾 | TWN 2
+  - US_speednode_0179
   - 🇩🇪 德国 | DEU 5
+  - 🇪🇸 西班牙 | ESP
+  - 🇺🇸US_18|3.0MB/s|K001-260618
   - 🇩🇪 德国 | DEU 6
+  - 🇳🇱NL-108.181.124.226-0203 | 86.122MB
+  - US_speednode_0191
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -504,10 +495,9 @@ proxy-groups:
 - name: HK-POOL
   type: url-test
   proxies:
-  - 🇭🇰 香港 | HKG
   - 🇭🇰HK香港節點丨yoyapai.com (4)
   - 🇭🇰HK香港節點丨yoyapai.com (3)
-  - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰 香港 | HKG
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -516,8 +506,9 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇯🇵 日本 | JPN
-  - 🇯🇵JP_5|1.2MB/s
   - 🇯🇵JP_4|1.4MB/s
+  - 🇯🇵JP_2|1.4MB/s
+  - 🇯🇵JP_5|1.2MB/s
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -527,24 +518,24 @@ proxy-groups:
   proxies:
   - 🇺🇸US-173.244.56.9-5501 | 83.242MB
   - 🇺🇸US-173.244.56.6-5474 | 77.683MB
-  - 🇺🇸 美国 | USA 14-2
-  - 🇺🇸 美国 | USA 6-2
-  - 🇺🇸 美国 | USA-2
-  - 🇺🇸 美国 | USA 7-2
-  - 🇺🇸 美国 | USA 8
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 10
-  - 🇺🇸US_16|1.4MB/s
-  - 🇺🇸 美国 | USA 10-2
-  - 🇺🇸US_34|1.1MB/s|R002-260618
-  - 🇺🇸 美国 | USA 13
-  - 🇺🇸US_9|1.4MB/s
-  - 🇺🇸 美国 | USA 11-2
-  - 🇺🇸 美国 | USA 12-2
   - 🇺🇸 美国 | USA 2-2
+  - 🇺🇸 美国 | USA 8
+  - 🇺🇸US_18|3.0MB/s|K001-260618
+  - 🇺🇸 美国 | USA 14-2
+  - 🇺🇸US_34|1.1MB/s|R002-260618
+  - 🇺🇸 美国 | USA 6-2
+  - 🇺🇸US_19|1.9MB/s
   - 🇺🇸US_30|1.7MB/s
-  - 🇺🇸US_31|1.4MB/s
+  - 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA-2
   - 🇺🇸US_37|1.1MB/s
+  - 🇺🇸US_16|1.4MB/s
+  - 🇺🇸 美国 | USA 7-2
+  - 🇺🇸 美国 | USA 8-2
+  - 🇺🇸US_31|1.4MB/s
+  - 🇺🇸 美国 | USA 13
+  - 🇺🇸 美国 | USA 12-2
+  - 🇺🇸 美国 | USA 10-2
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -555,18 +546,18 @@ proxy-groups:
   - 🇳🇱 荷兰 | NLD-3
   - 🇺🇸US-173.244.56.9-5501 | 83.242MB
   - 🇺🇸US-173.244.56.6-5474 | 77.683MB
-  - 🇺🇸 美国 | USA 14-2
-  - 🇺🇸 美国 | USA 6-2
-  - 🇺🇸 美国 | USA-2
-  - US_speednode_0179
-  - 🇺🇸 美国 | USA 7-2
-  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
-  - 🇳🇱NL-109.201.152.181-8331 | 73.89MB
-  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
-  - 🇩🇪DE_14|1.9MB/s|K001-260618
-  - US_speednode_0170
-  - 🇹🇼 🇨🇳 台湾 | TWN 2
+  - 🇺🇸 美国 | USA 2-2
   - 🇨🇦CA_1|2.6MB/s
+  - 🇺🇸 美国 | USA 8
+  - US_speednode_0170
+  - 🇩🇪DE_14|1.9MB/s|K001-260618
+  - 🇳🇱NL-109.201.152.181-8331 | 73.89MB
+  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
+  - 🇩🇪DE_6|3.0MB/s
+  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - 🇹🇼 🇨🇳 台湾 | TWN 2
+  - US_speednode_0179
+  - 🇩🇪 德国 | DEU 5
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -576,19 +567,19 @@ proxy-groups:
   proxies:
   - 🇺🇸US-173.244.56.9-5501 | 83.242MB
   - 🇺🇸US-173.244.56.6-5474 | 77.683MB
-  - 🇺🇸 美国 | USA 14-2
-  - 🇺🇸 美国 | USA 6-2
-  - 🇺🇸 美国 | USA-2
-  - 🇺🇸 美国 | USA 7-2
-  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇺🇸 美国 | USA 2-2
   - 🇺🇸 美国 | USA 8
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇺🇸US_18|3.0MB/s|K001-260618
   - 🇭🇰HK香港節點丨yoyapai.com (3)
-  - 🇭🇰HK香港節點丨yoyapai.com (2)
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 2
   - 🇺🇸 美国 | USA 10
-  - 🇺🇸US_16|1.4MB/s
-  - 🇺🇸 美国 | USA 10-2
+  - 🇺🇸 美国 | USA 14-2
+  - 🇺🇸US_34|1.1MB/s|R002-260618
+  - 🇺🇸 美国 | USA 6-2
+  - 🇺🇸US_19|1.9MB/s
+  - 🇺🇸US_30|1.7MB/s
+  - 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA-2
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
