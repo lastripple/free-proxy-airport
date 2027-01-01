@@ -7,21 +7,8 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v8
-generated-at: '2027-01-01T18:47:04.300388+00:00'
+generated-at: '2027-01-01T19:16:55.335946+00:00'
 proxies:
-- name: 🇺🇸 美国 | USA
-  server: 137.175.82.44
-  port: 25673
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
 - name: 🇺🇸 美国 | USA 12
   server: 38.174.184.195
   port: 25674
@@ -34,26 +21,6 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: 🇺🇸 美国 | USA 10
-  server: 23.27.245.207
-  port: 443
-  type: vless
-  uuid: 82f959c3-f99f-4357-ab2b-f779e14e6676
-  tls: true
-  flow: xtls-rprx-vision
-  servername: 23.27.245.207.sslip.io
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_27|4.0MB/s
-  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
-  port: 443
-  server: 216.167.38.175
-  skip-cert-verify: false
-  sni: 216-167-38-175.sslip.io
-  type: trojan
   udp: true
 - name: 🇺🇸 美国 | USA 5
   server: 38.174.184.194
@@ -68,42 +35,6 @@ proxies:
   alpn:
   - h3
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '🏳[www.v2nodes.com] ss- #10'
-  password: n87cM0Lv7Y3T
-  port: 443
-  server: 66.163.117.245
-  type: ss
-- name: 🇳🇱NL-109.201.152.181-8632 | 107.324MB
-  server: 109.201.152.181
-  port: 443
-  type: ss
-  cipher: aes-128-cfb
-  password: shadowsocks
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 德国2|@ripaojiedian
-  password: c/bwraFtXztWMXYr2+1fnF6F3sfTZSITFRjMt7P1upY=
-  port: 443
-  server: 34.247.66.20
-  type: ss
-  udp: true
-- name: US_speednode_0191
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸 美国 | USA 17
-  server: 198.44.19.125
-  port: 8444
-  type: hysteria2
-  password: 9180a5d0c6d210deafd3
-  auth: 9180a5d0c6d210deafd3
-  sni: 198-44-19-125.sslip.io
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: f8ceea3b22c936043d4e
 - name: 🇺🇸 美国 | USA 4
   server: 137.175.82.41
   port: 25673
@@ -117,6 +48,99 @@ proxies:
   alpn:
   - h3
   udp: true
+- name: 🇺🇸 美国 | USA
+  server: 137.175.82.44
+  port: 25673
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_27|4.0MB/s
+  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
+  port: 443
+  server: 216.167.38.175
+  skip-cert-verify: false
+  sni: 216-167-38-175.sslip.io
+  type: trojan
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 德国2|@ripaojiedian
+  password: c/bwraFtXztWMXYr2+1fnF6F3sfTZSITFRjMt7P1upY=
+  port: 443
+  server: 34.247.66.20
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 443
+  server: 82.38.31.162
+  type: ss
+- name: 🇳🇱NL-109.201.152.181-8632 | 107.324MB
+  server: 109.201.152.181
+  port: 443
+  type: ss
+  cipher: aes-128-cfb
+  password: shadowsocks
+- cipher: chacha20-ietf-poly1305
+  name: '🏳[www.v2nodes.com] ss- #10'
+  password: n87cM0Lv7Y3T
+  port: 443
+  server: 66.163.117.245
+  type: ss
+- name: US_speednode_0191
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸 美国 | USA 10
+  server: 23.27.245.207
+  port: 443
+  type: vless
+  uuid: 82f959c3-f99f-4357-ab2b-f779e14e6676
+  tls: true
+  flow: xtls-rprx-vision
+  servername: 23.27.245.207.sslip.io
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇺🇸 美国 | USA 18
+  server: 204.202.24.20
+  port: 35678
+  type: hysteria
+  auth_str: dongtaiwang.com
+  auth-str: dongtaiwang.com
+  up: 100
+  down: 100
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇳🇱NL-108.181.124.226-0227 | 114.773MB
+  server: 108.181.124.226
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+- name: US_speednode_0279
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 162.243.146.243
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: testuser1
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -136,6 +160,17 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '20'
+  name: 🇺🇸US_5|1.1MB/s
+  port: 35678
+  server: 204.202.24.22
+  skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
   name: 🇺🇸US_15|1.4MB/s
   password: dongtaiwang.com
   port: 35678
@@ -147,6 +182,29 @@ proxies:
   type: hysteria
   up: '20'
   x-toolall-mihomo: true
+- name: US_speednode_0289
+  port: 443
+  server: 3.224.225.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸 美国 | USA 17
+  server: 198.44.19.125
+  port: 8444
+  type: hysteria2
+  password: 9180a5d0c6d210deafd3
+  auth: 9180a5d0c6d210deafd3
+  sni: 198-44-19-125.sslip.io
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: f8ceea3b22c936043d4e
+- cipher: chacha20-ietf-poly1305
+  name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  password: qItG8SueYQcP
+  port: 443
+  server: 108.181.121.170
+  type: ss
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -161,61 +219,6 @@ proxies:
   tls: true
   type: hysteria
   up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_5|1.1MB/s
-  port: 35678
-  server: 204.202.24.22
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- name: US_speednode_0279
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 162.243.146.243
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: testuser1
-- name: US_speednode_0298
-  port: 443
-  server: 64.98.50.100
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0289
-  port: 443
-  server: 3.224.225.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸 美国 | USA 18
-  server: 204.202.24.20
-  port: 35678
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 100
-  down: 100
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇺🇸US_4|1016KB/s
-  port: 443
-  server: 104.168.83.114
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
   x-toolall-mihomo: true
 - name: 🇸🇬 新加坡 | SGP 2
   server: sg-sg-003.superfast-vpn.com
@@ -235,26 +238,26 @@ proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
-  - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 12
-  - 🇺🇸 美国 | USA 10
-  - 🇺🇸US_27|4.0MB/s
   - 🇺🇸 美国 | USA 5
-  - '🏳[www.v2nodes.com] ss- #10'
-  - 🇳🇱NL-109.201.152.181-8632 | 107.324MB
-  - 德国2|@ripaojiedian
-  - US_speednode_0191
-  - 🇺🇸 美国 | USA 17
   - 🇺🇸 美国 | USA 4
-  - 🇺🇸US_8|1.3MB/s
-  - 🇺🇸US_15|1.4MB/s
-  - 🇺🇸US_16|1.4MB/s
-  - 🇺🇸US_5|1.1MB/s
-  - US_speednode_0279
-  - US_speednode_0298
-  - US_speednode_0289
+  - 🇺🇸 美国 | USA
+  - 🇺🇸US_27|4.0MB/s
+  - 德国2|@ripaojiedian
+  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - 🇳🇱NL-109.201.152.181-8632 | 107.324MB
+  - '🏳[www.v2nodes.com] ss- #10'
+  - US_speednode_0191
+  - 🇺🇸 美国 | USA 10
   - 🇺🇸 美国 | USA 18
-  - 🇺🇸US_4|1016KB/s
+  - 🇳🇱NL-108.181.124.226-0227 | 114.773MB
+  - US_speednode_0279
+  - 🇺🇸US_8|1.3MB/s
+  - 🇺🇸US_5|1.1MB/s
+  - 🇺🇸US_15|1.4MB/s
+  - US_speednode_0289
+  - 🇺🇸 美国 | USA 17
+  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -262,11 +265,11 @@ proxy-groups:
 - name: HK-POOL
   type: url-test
   proxies:
-  - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 12
-  - 🇺🇸 美国 | USA 10
-  - 🇺🇸US_27|4.0MB/s
   - 🇺🇸 美国 | USA 5
+  - 🇺🇸 美国 | USA 4
+  - 🇺🇸 美国 | USA
+  - 🇺🇸US_27|4.0MB/s
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -274,11 +277,11 @@ proxy-groups:
 - name: JP-POOL
   type: url-test
   proxies:
-  - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 12
-  - 🇺🇸 美国 | USA 10
-  - 🇺🇸US_27|4.0MB/s
   - 🇺🇸 美国 | USA 5
+  - 🇺🇸 美国 | USA 4
+  - 🇺🇸 美国 | USA
+  - 🇺🇸US_27|4.0MB/s
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -286,19 +289,18 @@ proxy-groups:
 - name: US-POOL
   type: url-test
   proxies:
-  - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 12
-  - 🇺🇸 美国 | USA 10
-  - 🇺🇸US_27|4.0MB/s
   - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 17
   - 🇺🇸 美国 | USA 4
-  - 🇺🇸US_8|1.3MB/s
-  - 🇺🇸US_15|1.4MB/s
-  - 🇺🇸US_16|1.4MB/s
-  - 🇺🇸US_5|1.1MB/s
+  - 🇺🇸 美国 | USA
+  - 🇺🇸US_27|4.0MB/s
+  - 🇺🇸 美国 | USA 10
   - 🇺🇸 美国 | USA 18
-  - 🇺🇸US_4|1016KB/s
+  - 🇺🇸US_8|1.3MB/s
+  - 🇺🇸US_5|1.1MB/s
+  - 🇺🇸US_15|1.4MB/s
+  - 🇺🇸 美国 | USA 17
+  - 🇺🇸US_16|1.4MB/s
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -306,21 +308,21 @@ proxy-groups:
 - name: AI-POOL
   type: url-test
   proxies:
-  - 🇺🇸 美国 | USA 10
   - 🇺🇸US_27|4.0MB/s
-  - 🇺🇸 美国 | USA 5
-  - '🏳[www.v2nodes.com] ss- #10'
-  - 🇳🇱NL-109.201.152.181-8632 | 107.324MB
   - 德国2|@ripaojiedian
+  - 🇳🇱[www.v2nodes.com] ss-NL-1510...
+  - 🇳🇱NL-109.201.152.181-8632 | 107.324MB
+  - '🏳[www.v2nodes.com] ss- #10'
   - US_speednode_0191
-  - 🇺🇸 美国 | USA 17
-  - 🇺🇸 美国 | USA 4
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 18
+  - 🇳🇱NL-108.181.124.226-0227 | 114.773MB
+  - US_speednode_0279
   - 🇺🇸US_8|1.3MB/s
-  - 🇺🇸US_15|1.4MB/s
-  - 🇺🇸US_16|1.4MB/s
-  - 🇺🇸US_5|1.1MB/s
-  - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 12
+  - 🇺🇸 美国 | USA 5
+  - 🇺🇸 美国 | USA 4
+  - 🇺🇸 美国 | USA
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -328,19 +330,18 @@ proxy-groups:
 - name: STREAM-POOL
   type: url-test
   proxies:
-  - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 12
-  - 🇺🇸 美国 | USA 10
-  - 🇺🇸US_27|4.0MB/s
   - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 17
   - 🇺🇸 美国 | USA 4
-  - 🇺🇸US_8|1.3MB/s
-  - 🇺🇸US_15|1.4MB/s
-  - 🇺🇸US_16|1.4MB/s
-  - 🇺🇸US_5|1.1MB/s
+  - 🇺🇸 美国 | USA
+  - 🇺🇸US_27|4.0MB/s
+  - 🇺🇸 美国 | USA 10
   - 🇺🇸 美国 | USA 18
-  - 🇺🇸US_4|1016KB/s
+  - 🇺🇸US_8|1.3MB/s
+  - 🇺🇸US_5|1.1MB/s
+  - 🇺🇸US_15|1.4MB/s
+  - 🇺🇸 美国 | USA 17
+  - 🇺🇸US_16|1.4MB/s
   - 🇸🇬 新加坡 | SGP 2
   url: https://www.gstatic.com/generate_204
   interval: 300
